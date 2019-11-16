@@ -13,7 +13,7 @@ LearningLocker::persona()->create([
   "name" : "Example Persona",
 ]);
 ```
-[https://docs.learninglocker.net/http-personas/](Learning Locker Persona Docs)
+[Learning Locker Persona Docs](https://docs.learninglocker.net/http-personas/)
 
 Delete a persona in Learning Locker.
 ```php
