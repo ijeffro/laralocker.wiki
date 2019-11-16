@@ -1,4 +1,4 @@
-### Learning Locker Persona's
+### Learning Locker Persona's [Docs](https://docs.learninglocker.net/http-personas/)
 A persona represents a person with many identifiers and attributes across systems. 
 
 #### Creating a Persona
@@ -9,7 +9,6 @@ LearningLocker::persona()->create([
   "name" : "Example Persona",
 ]);
 ```
-[Persona Docs](https://docs.learninglocker.net/http-personas/)
 
 Delete a persona in Learning Locker.
 ```php
