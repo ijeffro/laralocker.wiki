@@ -9,4 +9,4 @@
 <h1 align="center">Laralocker</h1>
 
 
-<p align="center">A Laravel package for Learning Locker® the most installed Learning Record Store in the world. LaraLocker is a PHP Client for the Learning Locker® API with support for Laravel.</p>
+<p align="center">A Laravel package for Learning Locker® the most installed Learning Record Store in the world.</p>
