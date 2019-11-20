@@ -35,7 +35,7 @@ Create a single Learning Locker® Persona Identifier by the Persona Identifier's
 ```php 
 LearningLocker::persona()->identifier()->create($data);
 
-LearningLocker::personaIdentifier($id)->create($data);
+LearningLocker::personaIdentifier()->create($data);
 ```
 <br>
 
