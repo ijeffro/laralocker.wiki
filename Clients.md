@@ -8,9 +8,9 @@ Get a single Learning Locker® client by a client's `$id`.
 LearningLocker::client($id)->get();
 ```
 
-Update a single Learning Locker® client by a client's `$id`.
+Update a single Learning Locker® client by a client's `$id` and `$data`.
 ```php 
-LearningLocker::client($id)->get();
+LearningLocker::client($id)->update($data);
 ```
 
 Delete a single Learning Locker® client by a client's `$id`.
