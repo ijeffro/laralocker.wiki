@@ -2,26 +2,31 @@ Get all the Learning Locker® downloads.
 ```php 
 LearningLocker::downloads()->get();
 ```
+<br>
 
 Get a single Learning Locker® download by the download's `$id`.
 ```php 
 LearningLocker::download($id)->get();
 ```
+<br>
 
 Delete a single Learning Locker® download by the download `$id`.
 ```php 
 LearningLocker::download($id)->delete();
 ```
+<br>
 
 Update a single Learning Locker® download by a download's `$id` and `$data`.
 ```php 
 LearningLocker::download($id)->update($data);
 ```
+<br>
 
 Create a single Learning Locker® download by the download `$id`.
 ```php 
 LearningLocker::download()->create($data);
 ```
+<br>
 
 <h2>Data Structure</h2>
 
