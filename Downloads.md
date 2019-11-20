@@ -18,7 +18,7 @@ Create a single Learning Locker® download by the download `$id`.
 LearningLocker::download()->create($data);
 ```
 
-<h3>Data Structure</h3>
+<h2>Data Structure</h2>
 
 
 ```json
