@@ -1,5 +1,3 @@
-<h1>Journey Progress</h1>
-
 Get all the Learning Locker® journey's progress.
 ```php 
 LearningLocker::dashboards()->get();
