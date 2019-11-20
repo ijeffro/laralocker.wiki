@@ -1,4 +1,3 @@
-<h1>Clients</h1>
 <a href="https://docs.learninglocker.net/http-clients/" target="blank">Client Documentation</a>
 <p>The Client allows you to access Learning Locker® via the REST interface. The model contains details for permissions, authenticating and storing the xapi request. The Client's key and secret identifies the Client's organisation. You can request the Client model with the following example.</p>
 
