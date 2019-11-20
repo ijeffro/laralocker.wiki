@@ -2,26 +2,31 @@ Get all the Learning Locker® dashboards.
 ```php 
 LearningLocker::dashboards()->get();
 ```
+<br>
 
 Get a single Learning Locker® dashboard by a dashboard's `$id`.
 ```php 
 LearningLocker::dashboard($id)->get();
 ```
+<br>
 
 Update a single Learning Locker® client by a client's `$id` and `$data`.
 ```php 
 LearningLocker::dashboard($id)->update($data);
 ```
+<br>
 
 Delete a single Learning Locker® dashboard by a dashboard's `$id`.
 ```php 
 LearningLocker::dashboard($id)->delete();
 ```
+<br>
 
 Create a single Learning Locker® dashboard by a dashboard's `$id`.
 ```php 
 LearningLocker::dashboard()->create($data);
 ```
+<br>
 
 <h2>Data Structure</h2>
 
