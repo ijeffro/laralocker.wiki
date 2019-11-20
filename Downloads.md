@@ -1,5 +1,3 @@
-<h1>Downloads</h1>
-
 Get all the Learning Locker® downloads.
 ```php 
 LearningLocker::downloads()->get();
