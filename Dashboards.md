@@ -1,5 +1,3 @@
-<h1>Dashboards</h1>
-
 Get all the Learning Locker® dashboards.
 ```php 
 LearningLocker::dashboards()->get();
