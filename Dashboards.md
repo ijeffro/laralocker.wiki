@@ -8,6 +8,11 @@ Get a single Learning Locker® dashboard by a dashboard's `$id`.
 LearningLocker::dashboard($id)->get();
 ```
 
+Update a single Learning Locker® dashboard by a dashboard's `$id`.
+```php 
+LearningLocker::dashboard($id)->get();
+```
+
 Delete a single Learning Locker® dashboard by a dashboard's `$id`.
 ```php 
 LearningLocker::dashboard($id)->delete();
