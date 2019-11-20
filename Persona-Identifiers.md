@@ -26,7 +26,7 @@ Update a single Learning Locker® Persona Identifier by a Identifier's `$id` and
 ```php 
 LearningLocker::persona()->identifier($id)->update($data);
 
-LearningLocker::personaIdentifiers($id)->get();
+LearningLocker::personaIdentifiers($id)->update($data);
 ```
 <br>
 
