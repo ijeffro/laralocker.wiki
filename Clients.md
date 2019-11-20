@@ -3,17 +3,17 @@ Get all the Learning Locker® clients.
 LearningLocker::clients()->get();
 ```
 
-Get a single Learning Locker® client by the client's `$id`.
+Get a single Learning Locker® client by a client's `$id`.
 ```php 
 LearningLocker::client($id)->get();
 ```
 
-Delete a single Learning Locker® client by the client's `$id`.
+Delete a single Learning Locker® client by a client's `$id`.
 ```php 
 LearningLocker::client($id)->delete();
 ```
 
-Create a single Learning Locker® client by the client's `$id`.
+Create a single Learning Locker® client by a client's `$id`.
 ```php 
 LearningLocker::client()->create($data);
 ```
