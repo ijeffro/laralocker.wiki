@@ -8,6 +8,11 @@ Get progress from a single Journey Learning Locker® journey's progress by the c
 LearningLocker::journey($id)->get();
 ```
 
+Update a single Learning Locker® journey by a journey's `$id` and `$data`.
+```php 
+LearningLocker::journey($id)->update($data);
+```
+
 Delete a single Learning Locker® client by the client's `$id`.
 ```php 
 LearningLocker::journey($id)->delete();
