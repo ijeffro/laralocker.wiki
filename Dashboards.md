@@ -8,7 +8,7 @@ Get a single Learning Locker® dashboard by a dashboard's `$id`.
 LearningLocker::dashboard($id)->get();
 ```
 
-Update a single Learning Locker® dashboard by a dashboard's `$id`.
+Update a single Learning Locker® client by a client's `$id` and `$data`.
 ```php 
 LearningLocker::dashboard($id)->update($data);
 ```
