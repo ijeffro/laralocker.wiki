@@ -12,6 +12,26 @@
 <p align="center">A Laravel package for Learning Locker® the most installed Learning Record Store in the world.</p>
 
 
+<h2>Table of Contents</h2>
+<p><b>1. Setup Instructions</b></p>
+<p><b>2. Usage Instructions</b></p>
+  <p>2.1. <a href="https://github.com/ijeffro/laralocker/wiki/Clients">Client</a></p>
+  <p>2.2. <a href="https://github.com/ijeffro/laralocker/wiki/Dashboards">Dashboards</a></p>
+  <p>2.3. <a href="https://github.com/ijeffro/laralocker/wiki/Downloads">Downloads</a></p>
+  <p>2.4. <a href="https://github.com/ijeffro/laralocker/wiki/Exports">Exports</a></p>
+  <p>2.5. <a href="https://github.com/ijeffro/laralocker/wiki/Journey-Progress">Journey Progress</a></p>
+  <p>2.6. <a href="https://github.com/ijeffro/laralocker/wiki/Journeys">Journeys</a></p>
+  <p>2.7. <a href="https://github.com/ijeffro/laralocker/wiki/Organisations">Organisations</a></p>
+  <p>2.8. <a href="https://github.com/ijeffro/laralocker/wiki/Persona-Attributes">Persona Attributes</a></p>
+  <p>2.9. <a href="https://github.com/ijeffro/laralocker/wiki/Persona-Identifiers">Persona Identifiers</a></p>
+  <p>2.9. <a href="https://github.com/ijeffro/laralocker/wiki/Personas">Persona</a></p>
+  <p>2.10. <a href="https://github.com/ijeffro/laralocker/wiki/Queries">Queries</a></p>
+  <p>2.11. <a href="https://github.com/ijeffro/laralocker/wiki/Roles">Roles</a></p>
+  <p>2.12. <a href="https://github.com/ijeffro/laralocker/wiki/Statements">Statements</a></p>
+  <p>2.13. <a href="https://github.com/ijeffro/laralocker/wiki/Stores">Stores</a></p>
+  <p>2.14. <a href="https://github.com/ijeffro/laralocker/wiki/Users">Users</a></p>
+  <p>2.15. <a href="https://github.com/ijeffro/laralocker/wiki/Visualisations">Visualisations</a></p>
+
 <h2>Package Installation</h2>
 
 <p><a href="https://laravel.com/docs/4.2">Laravel 4.2</a> requires <a href="https://github.com/ijeffro/laralocker/tree/1.0">Laralocker 1.0</a></p>
