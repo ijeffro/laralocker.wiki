@@ -26,11 +26,13 @@ Delete a single Learning Locker® Persona Identifier by the Persona Identifier's
 ```php 
 LearningLocker::persona()->identifier($id)->delete();
 ```
+<br>
 
 Create a single Learning Locker® Persona Identifier by the Persona Identifier's `$id`.
 ```php 
 LearningLocker::persona($id)->attribute()->create($data);
 ```
+<br>
 
 <h2>Data Structure</h2>
 
