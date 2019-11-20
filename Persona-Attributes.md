@@ -8,6 +8,11 @@ Get a single Learning Locker® download by the download's `$id`.
 LearningLocker::persona($id)->attributes()->get();
 ```
 
+Update a single Learning Locker® persona attribute by a persona attributes `$id` and `$data`.
+```php 
+LearningLocker::persona()->attribute($id)->update($data);
+```
+
 Delete a single Learning Locker® download by the download `$id`.
 ```php 
 LearningLocker::persona($id)->attribute()->delete();
