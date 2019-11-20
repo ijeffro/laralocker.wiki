@@ -2,26 +2,31 @@ Get all the Learning Locker® clients.
 ```php 
 LearningLocker::clients()->get();
 ```
+<br>
 
 Get a single Learning Locker® client by a client's `$id`.
 ```php 
 LearningLocker::client($id)->get();
 ```
+<br>
 
 Update a single Learning Locker® client by a client's `$id` and `$data`.
 ```php 
 LearningLocker::client($id)->update($data);
 ```
+<br>
 
 Delete a single Learning Locker® client by a client's `$id`.
 ```php 
 LearningLocker::client($id)->delete();
 ```
+<br>
 
 Create a single Learning Locker® client by a client's `$id`.
 ```php 
 LearningLocker::client()->create($data);
 ```
+<br>
 
 <h2>Data Structure</h2>
 
