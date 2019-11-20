@@ -2,26 +2,31 @@ Get all the Learning Locker® exports.
 ```php 
 LearningLocker::exports()->get();
 ```
+<br>
 
 Get a single Learning Locker® export by the export's `$id`.
 ```php 
 LearningLocker::export($id)->get();
 ```
+<br>
 
 Delete a single Learning Locker® export by the export's `$id`.
 ```php 
 LearningLocker::export($id)->delete();
 ```
+<br>
 
 Update a single Learning Locker® export by a export's `$id` and `$data`.
 ```php 
 LearningLocker::export($id)->update($data);
 ```
+<br>
 
 Create a single Learning Locker® export by the export's `$id`.
 ```php 
 LearningLocker::export()->create($data);
 ```
+<br>
 
 <h2>Data Structure</h2>
 
