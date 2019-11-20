@@ -3,17 +3,17 @@ Get all the Learning Locker® dashboards.
 LearningLocker::dashboards()->get();
 ```
 
-Get a single Learning Locker® client by the client's `$id`.
+Get a single Learning Locker® dashboard by a dashboard's `$id`.
 ```php 
 LearningLocker::dashboard($id)->get();
 ```
 
-Delete a single Learning Locker® client by the client's `$id`.
+Delete a single Learning Locker® dashboard by a dashboard's `$id`.
 ```php 
 LearningLocker::dashboard($id)->delete();
 ```
 
-Create a single Learning Locker® client by the client's `$id`.
+Create a single Learning Locker® dashboard by a dashboard's `$id`.
 ```php 
 LearningLocker::dashboard()->create($data);
 ```
