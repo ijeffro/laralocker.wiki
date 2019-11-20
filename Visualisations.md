@@ -15,7 +15,7 @@ LearningLocker::visualisation($id)->delete();
 
 Create a single Learning Locker® visualisations by a visualisations's `$id`.
 ```php 
-LearningLocker::dashboard()->create($data);
+LearningLocker::visualisation()->create($data);
 ```
 
 <h2>Data Structure</h2>
