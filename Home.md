@@ -14,8 +14,9 @@
 
 <h2>Table of Contents</h2>
 <p><b>1. Setup Instructions</b></p>
+  <p>1.1. Package Installation</p>
 <p><b>2. Usage Instructions</b></p>
-  <p>2.1. <a href="https://github.com/ijeffro/laralocker/wiki/Clients">Client</a></p>
+  <p>2.1. <a href="https://github.com/ijeffro/laralocker/wiki/Clients">Clients</a></p>
   <p>2.2. <a href="https://github.com/ijeffro/laralocker/wiki/Dashboards">Dashboards</a></p>
   <p>2.3. <a href="https://github.com/ijeffro/laralocker/wiki/Downloads">Downloads</a></p>
   <p>2.4. <a href="https://github.com/ijeffro/laralocker/wiki/Exports">Exports</a></p>
