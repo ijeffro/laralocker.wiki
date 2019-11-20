@@ -13,6 +13,11 @@ Delete a single Learning Locker® export by the export's `$id`.
 LearningLocker::export($id)->delete();
 ```
 
+Update a single Learning Locker® export by a export's `$id` and `$data`.
+```php 
+LearningLocker::export($id)->update($data);
+```
+
 Create a single Learning Locker® export by the export's `$id`.
 ```php 
 LearningLocker::export()->create($data);
