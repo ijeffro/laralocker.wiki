@@ -20,7 +20,6 @@ LearningLocker::client($id)->get();
 LearningLocker::client($id)->delete();
 ```
 
-
 <p>The request will return all the clients created by the Learning Locker® organisation. When requesting multiply clients from a Learning Locker® organisations the response will typically be structured in the following manner.</p>
 
 ```json
