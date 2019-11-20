@@ -9,6 +9,7 @@ LearningLocker::personaIdentifiers()->get();
 Get all the Learning Locker® Persona Identifiers by a Persona's `$id`.
 ```php 
 LearningLocker::persona($id)->identifiers()->get();
+
 LearningLocker::personaIdentifiers()->get();
 ```
 <br>
@@ -24,6 +25,8 @@ LearningLocker::personaIdentifiers($id)->get();
 Update a single Learning Locker® Persona Identifier by a Identifier's `$id` and `$data`.
 ```php 
 LearningLocker::persona()->identifier($id)->update($data);
+
+LearningLocker::personaIdentifiers($id)->get();
 ```
 <br>
 
