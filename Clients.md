@@ -10,7 +10,7 @@ LearningLocker::client($id)->get();
 ```
 <br>
 
-Update a single Learning Locker® client by a client's `$id` and `$data`.
+Update a single Learning Locker® client by a client's `$id` and update `$data`.
 ```php 
 LearningLocker::client($id)->update($data);
 ```
