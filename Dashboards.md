@@ -23,21 +23,26 @@ LearningLocker::dashboard()->create($data);
 
 ```json
 {
-  "_id" : "59c2371616bc715f83c34506",
-  "createdAt" : "2017-09-20T09:40:44.962Z",
-  "updatedAt" : "2017-09-20T09:40:58.376Z",
+  "_id" : "59c2371c16bc715f83c3450c",
+  "createdAt" : "2017-04-28T09:03:57.332Z",
+  "updatedAt" : "2017-05-18T12:55:24.430Z",
+  "owner" : "59c2371c16bc715f83c34509",
+  "title" : "Example Dashboard",
   "organisation" : "59c2371c16bc715f83c34507",
-  "lrs_id" : "59c2371c16bc715f83c34508",
-  "title" : "Example Client",
-  "scopes" : [
-    "xapi/all",
-    "all"
+  "visibility" : "NOWHERE",
+  "widgets" : [
+    {
+      "title" : "Example Widget",
+      "_id" : "59c2371c16bc715f83c3450a",
+      "h" : 4,
+      "w" : 4,
+      "y" : 0,
+      "x" : 0,
+      "visualisation" : "59c2371c16bc715f83c3450b"
+    }
   ],
-  "isTrusted" : true,
-  "authority" : "{\"objectType\":\"Agent\",\"name\":\"NewClient\",\"mbox\":\"mailto:hello@learninglocker.net\"}",
-  "api" : {
-    "basic_secret" : "aaa",
-    "basic_key" : "bbb"
-  }
+  "filter" : "{}",
+  "public" : false,
+  "isPublic" : true
 }
 ```
