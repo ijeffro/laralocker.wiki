@@ -1,4 +1,4 @@
-### Learning Locker Persona's
+
 #### [Docs](https://docs.learninglocker.net/http-personas/)
 A persona represents a person with many identifiers and attributes across systems. 
 
