@@ -1,19 +1,19 @@
-Get all the Learning Locker® downloads.
+Get all the Learning Locker® exports.
 ```php 
 LearningLocker::exports()->get();
 ```
 
-Get a single Learning Locker® download by the download's `$id`.
+Get a single Learning Locker® export by the export's `$id`.
 ```php 
 LearningLocker::export($id)->get();
 ```
 
-Delete a single Learning Locker® download by the download `$id`.
+Delete a single Learning Locker® export by the export's `$id`.
 ```php 
 LearningLocker::export($id)->delete();
 ```
 
-Create a single Learning Locker® download by the download `$id`.
+Create a single Learning Locker® export by the export's `$id`.
 ```php 
 LearningLocker::export()->create($data);
 ```
