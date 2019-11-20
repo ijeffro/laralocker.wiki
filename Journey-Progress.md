@@ -3,7 +3,7 @@ Get all the Learning Locker® journey's progress.
 LearningLocker::journey()->progress()->get();
 ```
 
-Get progress from a single Journey Learning Locker® journey's progress by the client's `$id`.
+Get progress from a single Journey Learning Locker® journey's progress by a Journey's `$id`.
 ```php 
 LearningLocker::journey($id)->progress()->get();
 ```
@@ -13,7 +13,7 @@ Update a single Learning Locker® journey progress by a journey progress's `$id`
 LearningLocker::journey()->progress($id)->update($data);
 ```
 
-Delete a single Learning Locker® client by the client's `$id`.
+Delete a Learning Locker® Journey's Progress by the client's `$id`.
 ```php 
 LearningLocker::journey($id)->progress()->delete();
 ```
