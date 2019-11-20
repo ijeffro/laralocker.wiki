@@ -2,21 +2,25 @@ Get all the Learning Locker® Persona Identifiers.
 ```php 
 LearningLocker::persona()->identifiers()->get();
 ```
+<br>
 
 Get all the Learning Locker® Persona Identifiers by a Persona's `$id`.
 ```php 
 LearningLocker::persona($id)->identifiers()->get();
 ```
+<br>
 
 Get a single Learning Locker® Persona Identifier by a Identifier's `$id`.
 ```php 
 LearningLocker::persona()->identifier($id)->get();
 ```
+<br>
 
 Update a single Learning Locker® Persona Identifier by a Identifier's `$id` and `$data`.
 ```php 
 LearningLocker::persona()->identifier($id)->update($data);
 ```
+<br>
 
 Delete a single Learning Locker® Persona Identifier by the Persona Identifier's `$id`.
 ```php 
