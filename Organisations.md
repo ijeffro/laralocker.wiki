@@ -8,6 +8,11 @@ Get a single Learning Locker® download by the download's `$id`.
 LearningLocker::organisation($id)->get();
 ```
 
+Update a single Learning Locker® organisation by a organisation's `$id` and `$data`.
+```php 
+LearningLocker::organisation($id)->update($data);
+```
+
 Delete a single Learning Locker® download by the download `$id`.
 ```php 
 LearningLocker::organisation($id)->delete();
