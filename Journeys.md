@@ -1,21 +1,21 @@
 Get all the Learning Locker® journey's progress.
 ```php 
-LearningLocker::dashboards()->get();
+LearningLocker::journeys()->get();
 ```
 
 Get progress from a single Journey Learning Locker® journey's progress by the client's `$id`.
 ```php 
-LearningLocker::dashboard($id)->get();
+LearningLocker::journey($id)->get();
 ```
 
 Delete a single Learning Locker® client by the client's `$id`.
 ```php 
-LearningLocker::dashboard($id)->delete();
+LearningLocker::journey($id)->delete();
 ```
 
 Create a single Learning Locker® client by the client's `$id`.
 ```php 
-LearningLocker::dashboard()->create($data);
+LearningLocker::journey()->create($data);
 ```
 
 <h2>Data Structure</h2>
