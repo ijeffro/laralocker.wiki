@@ -13,6 +13,11 @@ Delete a single Learning Locker® download by the download `$id`.
 LearningLocker::download($id)->delete();
 ```
 
+Update a single Learning Locker® download by a download's `$id` and `$data`.
+```php 
+LearningLocker::download($id)->update($data);
+```
+
 Create a single Learning Locker® download by the download `$id`.
 ```php 
 LearningLocker::download()->create($data);
