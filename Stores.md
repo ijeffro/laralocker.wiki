@@ -1,7 +1,7 @@
 <p>A store holds collections of statements. (may be referred to as lrs).</p>
 
 It is accessible through the following HTTP interfaces:
-* REST HTTP Interface via http://www.example.org/api/v2/lrs.
+* REST HTTP Interface via `http://www.example.org/api/v2/lrs`.
 <br>
 
 Get all the Learning Locker® stores - (LRS).
@@ -30,7 +30,7 @@ LearningLocker::store()->create($data);
 
 Update a single Learning Locker® store with a store's `$id` and an array of `$data`.
 ```php 
-LearningLocker::store()->create($data);
+LearningLocker::store($id)->update($data);
 ```
 <br><br>
 
