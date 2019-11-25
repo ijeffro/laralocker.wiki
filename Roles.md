@@ -2,17 +2,19 @@ Get all the Learning Locker® roles.
 ```php 
 LearningLocker::roles()->get();
 ```
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 
 Get a single Learning Locker® role by a role's `$id`.
 ```php 
 LearningLocker::role($id)->get();
 ```
+&nbsp;&nbsp;
 
 Delete a single Learning Locker® role by a role's `$id`.
 ```php 
 LearningLocker::role($id)->delete();
 ```
+&nbsp;&nbsp;
 
 Create a single Learning Locker® role by a role's `$id`.
 ```php 
@@ -23,6 +25,7 @@ Update a single Learning Locker® role by a role's `$id`.
 ```php 
 LearningLocker::role($id)->update($data);
 ```
+&nbsp;&nbsp;
 
 <h2>Data Structure</h2>
 You can use either an object or an array when creating or updating a Learning Locker® role.
