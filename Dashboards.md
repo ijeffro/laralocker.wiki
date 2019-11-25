@@ -1,74 +1,49 @@
+<p>Details of dashboards.</p>
+
+It is accessible through the following HTTP interfaces:
+* REST HTTP Interface via `http://www.example.org/api/v2/dashboard`.
+<br>
+
 Get all the Learning Locker® dashboards.
+
 ```php 
 LearningLocker::dashboards()->get();
 ```
 <br>
 
-Get a single Learning Locker® dashboard by a dashboard's `$id`.
+Get a single Learning Locker® dashboard with a dashboard's `$id`.
 ```php 
 LearningLocker::dashboard($id)->get();
 ```
 <br>
 
-Update a single Learning Locker® client by a client's `$id` and update `$data`.
-```php 
-LearningLocker::dashboard($id)->update($data);
-```
-<br>
-
-Delete a single Learning Locker® dashboard by a dashboard's `$id`.
+Delete a single Learning Locker® dashboard with a dashboard's `$id`.
 ```php 
 LearningLocker::dashboard($id)->delete();
 ```
 <br>
 
-Create a single Learning Locker® dashboard by a dashboard's `$id`.
+Create a single Learning Locker® dashboard with an array of `$data`.
 ```php 
 LearningLocker::dashboard()->create($data);
 ```
 <br>
+
+Update a single Learning Locker® dashboard with a dashboard's `$id` and an array of `$data`.
+```php 
+LearningLocker::dashboard($id)->update($data);
+```
+<br><br>
 
 
 <h2>Data Structures</h2>
 
 [Learning Locker® Dashboards Documentation](https://docs.learninglocker.net/http-dashboards/)
 
-<p>You can use either an object or an array when updating or creating a Learning Locker® User</p>
+<p>You can use object or an array when updating or creating a Learning Locker® Dashboard</p>
 
-<details><summary>Example Object</summary>
-<p>
 
-```json
-{
-  "_id" : "59c2371c16bc715f83c3450c",
-  "createdAt" : "2017-04-28T09:03:57.332Z",
-  "updatedAt" : "2017-05-18T12:55:24.430Z",
-  "owner" : "59c2371c16bc715f83c34509",
-  "title" : "Example Dashboard",
-  "organisation" : "59c2371c16bc715f83c34507",
-  "visibility" : "NOWHERE",
-  "widgets" : [
-    {
-      "title" : "Example Widget",
-      "_id" : "59c2371c16bc715f83c3450a",
-      "h" : 4,
-      "w" : 4,
-      "y" : 0,
-      "x" : 0,
-      "visualisation" : "59c2371c16bc715f83c3450b"
-    }
-  ],
-  "filter" : "{}",
-  "public" : false,
-  "isPublic" : true
-}
-```
-
-</p>
-</details>
-
-<details><summary>Example Array</summary>
-<p>
+<details><summary>Dashboard Example</summary>
 
 ```php
 [
@@ -132,5 +107,35 @@ LearningLocker::dashboard()->create($data);
 ];
 ```
 
-</p>
+</details>
+
+
+<details><summary>Dashboard Model</summary>
+
+```json
+{
+  "_id" : "59c2371c16bc715f83c3450c",
+  "createdAt" : "2017-04-28T09:03:57.332Z",
+  "updatedAt" : "2017-05-18T12:55:24.430Z",
+  "owner" : "59c2371c16bc715f83c34509",
+  "title" : "Example Dashboard",
+  "organisation" : "59c2371c16bc715f83c34507",
+  "visibility" : "NOWHERE",
+  "widgets" : [
+    {
+      "title" : "Example Widget",
+      "_id" : "59c2371c16bc715f83c3450a",
+      "h" : 4,
+      "w" : 4,
+      "y" : 0,
+      "x" : 0,
+      "visualisation" : "59c2371c16bc715f83c3450b"
+    }
+  ],
+  "filter" : "{}",
+  "public" : false,
+  "isPublic" : true
+}
+```
+
 </details>
