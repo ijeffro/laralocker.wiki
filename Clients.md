@@ -43,7 +43,7 @@ LearningLocker::client($id)->update($data);
 
 <a href="https://docs.learninglocker.net/http-clients/" target="_blank">Learning Locker® Clients Documentation</a>
 <br>
-<p>You can use either an object or an array when updating or creating a Learning Locker® Clients</p>
+<p>You can use an array when updating or creating a Learning Locker® Clients</p>
 
 
 <details><summary>Client Example</summary>
