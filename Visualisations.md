@@ -1,7 +1,7 @@
 <p>Visualisation configuration.</p>
 
 It is accessible through the following HTTP interfaces:
-* REST HTTP Interface via `http://www.example.org/api/v2/visualisation`.
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/visualisation`.
 <br>
 
 Get all the Learning Locker® visualisations.
