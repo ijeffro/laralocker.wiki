@@ -17,14 +17,14 @@ LearningLocker::client($id)->get();
 ```
 <br>
 
-Delete a single Learning Locker® client with a client's `$id`
+Delete a single Learning Locker® client with a client's `$id`.
 
 ```php 
 LearningLocker::client($id)->delete();
 ```
 <br>
 
-Create a single Learning Locker® client by a client's `$id` and an array of `$data`.
+Create a single Learning Locker® client with an array of `$data`.
 
 ```php 
 LearningLocker::client()->create($data);
