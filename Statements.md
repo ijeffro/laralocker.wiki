@@ -1,3 +1,13 @@
+Statements hold all of the xAPI records that have been inserted into the database via the xAPI Statements HTTP interface.
+
+It is accessible through the following HTTP interfaces:
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/statement`.
+
+<p>Whilst statements can be inserted via the Models HTTP interface, this is not recommended as it bypasses all validation, reference and void checking, leading to invalid xAPI records.</p>
+
+<p>Statements can be deleted by the REST API. See Statement Deletion API for more information.</p>
+<br>
+
 Get all the Learning Locker® statements.
 ```php 
 LearningLocker::statements()->get();
