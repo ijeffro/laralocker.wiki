@@ -2,6 +2,7 @@ Get all the Learning Locker® roles.
 ```php 
 LearningLocker::roles()->get();
 ```
+&nbsp;&nbsp;&nbsp;
 
 Get a single Learning Locker® role by a role's `$id`.
 ```php 
