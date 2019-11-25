@@ -26,13 +26,12 @@ Update a single Learning Locker® role by a role's `$id`.
 ```php 
 LearningLocker::role($id)->update($data);
 ```
-&nbsp;
+&nbsp;&nbsp;
 
 <h2>Data Structure</h2>
 <p>You can use either an object or an array when creating or updating a Learning Locker® role.</p>
-&nbsp;
 
-<h3>Example Object</h3> &nbsp;
+<h3>Example Object</h3>
 
 ```json
 {
@@ -48,9 +47,9 @@ LearningLocker::role($id)->update($data);
 }
 ```
 
-&nbsp;&nbsp;
+&nbsp;
 
-<h3>Example Array</h3> &nbsp;
+<h3>Example Array</h3>
 
 ```php
 [
