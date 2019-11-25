@@ -10,13 +10,13 @@ LearningLocker::personaAttributes()->get();
 ```
 <br>
 
-Get a single Learning Locker® persona attribute with a persona attribute's `$id`.
+Get a single Learning Locker® persona attribute with a attribute's `$id`.
 ```php 
 LearningLocker::personaAttribute($id)->get();
 ```
 <br>
 
-Delete a single Learning Locker® download by the download `$id`.
+Delete a single Learning Locker® persona attribute with an attribute's `$id`.
 ```php 
 LearningLocker::personaAttribute($id)->delete();
 ```
@@ -28,7 +28,7 @@ LearningLocker::personaAttribute()->create($data);
 ```
 <br>
 
-Update a single Learning Locker® persona attribute with a persona attribute's `$id` and an array of `$data`.
+Update a single Learning Locker® persona attribute with an attribute's `$id` and an array of `$data`.
 ```php 
 LearningLocker::personaAttribute($id)->update($data);
 ```
