@@ -28,7 +28,7 @@ LearningLocker::role()->create($data);
 ```
 <br>
 
-Update a single Learning Locker® role with a role's `$id and an array of `$data`.
+Update a single Learning Locker® role with a role's `$id` and an array of `$data`.
 ```php 
 LearningLocker::role($id)->update($data);
 ```
