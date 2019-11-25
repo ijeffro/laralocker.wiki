@@ -10,13 +10,13 @@ LearningLocker::downloads()->get();
 ```
 <br>
 
-Get a single Learning Locker® download with the download's `$id`.
+Get a single Learning Locker® download with a download's `$id`.
 ```php 
 LearningLocker::download($id)->get();
 ```
 <br>
 
-Delete a single Learning Locker® download by the download `$id`.
+Delete a single Learning Locker® download with a download's `$id`.
 ```php 
 LearningLocker::download($id)->delete();
 ```
@@ -36,9 +36,10 @@ LearningLocker::download($id)->update($data);
 
 <h2>Data Structures</h2>
 
-[Learning Locker® Downloads Documentation](https://docs.learninglocker.net/http-downloads/)
+<a href="https://docs.learninglocker.net/http-downloads/">Learning Locker® Downloads Documentation</a>
+<br>
 
-<p>You can use either an object or an array when updating or creating a Learning Locker® Downloads</p>
+<p>You can use an array when updating or creating a Learning Locker® Downloads</p>
 
 <details><summary>Download Example</summary>
 
