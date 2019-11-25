@@ -39,7 +39,7 @@ LearningLocker::personaAttribute($id)->update($data);
 
 <a href="https://docs.learninglocker.net/http-persona-attributes/" target="_blank">Learning Locker® Persona Attributes Documentation</a>
 <br>
-<p>You can use an array when updating or creating a Learning Locker® Personas</p>
+<p>You can use an array when updating or creating a Learning Locker® Persona Attributes</p>
 
 <details><summary>Persona Attribute Example</summary>
 
