@@ -1,7 +1,7 @@
 <p>Holds records of exports.</p>
 
 It is accessible through the following HTTP interfaces:
-* REST HTTP Interface via `http://www.example.org/api/v2/download`.
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/download`.
 <br>
 
 Get all the Learning Locker® downloads.
