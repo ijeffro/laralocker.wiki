@@ -24,6 +24,12 @@ LearningLocker::personaIdentifier($id)->delete();
 ```
 <br>
 
+Update a single Learning Locker® persona identifier with an identifier's `$id` and an array of `$data`.
+```php 
+LearningLocker::personaIdentifier($id)->update($data);
+```
+<br>
+
 Create a single Learning Locker® persona identifier with an array of `$data`.
 ```php
 LearningLocker::persona($id)->identifier()->create($data);
@@ -67,12 +73,7 @@ LearningLocker::persona($id)->identifier()->create([
   "value" => 'http://www.example.org/example-user',
 ]);
 ```
-<br>
 
-Update a single Learning Locker® persona identifier with an identifier's `$id` and an array of `$data`.
-```php 
-LearningLocker::personaIdentifier($id)->update($data);
-```
 <br><br>
 
 
