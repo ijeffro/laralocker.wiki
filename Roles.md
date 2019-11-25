@@ -60,7 +60,9 @@ You can use either an object or an array when creating or updating a Learning Lo
 ```
 
 <h2>Organisation Scopes</h2>
-An organisation scope is a scope that is applied to a user per organisation. Available scopes:
+<p>An organisation scope is a scope that is applied to a user per organisation. Available scopes:</p>
+
+
 ```php
 * all
 * org/public/dashboard/view
