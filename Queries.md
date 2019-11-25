@@ -40,7 +40,7 @@ LearningLocker::query($id)->update($data);
 
 <a href="https://docs.learninglocker.net/http-queries/" target="_blank">Learning Locker® Queries Documentation</a>
 <br>
-<p>You can use an array when updating or creating a Learning Locker® Clients</p>
+<p>You can use an array when updating or creating a Learning Locker® Queries</p>
 
 
 <details><summary>Query Example</summary>
