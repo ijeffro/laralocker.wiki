@@ -20,6 +20,7 @@ Create a single Learning Locker® role by a role's `$id`.
 ```php 
 LearningLocker::role()->create($data);
 ```
+&nbsp;&nbsp;
 
 Update a single Learning Locker® role by a role's `$id`.
 ```php 
@@ -28,7 +29,7 @@ LearningLocker::role($id)->update($data);
 &nbsp;&nbsp;
 
 <h2>Data Structure</h2>
-You can use either an object or an array when creating or updating a Learning Locker® role.
+<p>You can use either an object or an array when creating or updating a Learning Locker® role.</p>
 
 <h3>Example Object</h3>
 
