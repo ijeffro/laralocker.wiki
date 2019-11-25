@@ -1,7 +1,7 @@
 <p>Organisations are a logical grouping of statements.</p>
 
 It is accessible through the following HTTP interfaces:
-* REST HTTP Interface via `http://www.example.org/api/v2/organisation`.
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/organisation`.
 <br>
 
 Get all the Learning Locker® organisation.
@@ -32,7 +32,7 @@ Update a single Learning Locker® organisation by a organisation's `$id` and an 
 ```php 
 LearningLocker::organisation($id)->update($data);
 ```
-<br>
+<br><br>
 
 
 <h2>Data Structure</h2>
