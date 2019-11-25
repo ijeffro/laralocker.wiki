@@ -38,8 +38,7 @@ LearningLocker::dashboard($id)->update($data);
 
 <h2>Data Structures</h2>
 
-[Learning Locker® Dashboards Documentation](https://docs.learninglocker.net/http-dashboards/)
-
+<a href="https://docs.learninglocker.net/http-dashboards/" target="_blank">Learning Locker® Dashboards Documentation</a>
 <p>You can use object or an array when updating or creating a Learning Locker® Dashboard</p>
 
 
