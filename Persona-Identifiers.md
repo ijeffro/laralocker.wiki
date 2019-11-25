@@ -87,6 +87,8 @@ LearningLocker::personaIdentifier($id)->update($data);
 <details><summary>Persona Identifier Example</summary>
 <br>
 
+You can select the persona via the data array `'persona' => '59c1219936229d4ce9634603'` or via the `persona($id)` function.
+
 <h3>Account Persona Attribute</h3>
 
 ```php
