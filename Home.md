@@ -21,7 +21,7 @@
 
 <h2>Package Installation</h2>
 
-<p><a href="https://laravel.com/docs/4.2">Laravel 4.2</a> requires <a href="https://github.com/ijeffro/laralocker/tree/1.0">Laralocker 1.0</a></p>
+<p><a href="https://laravel.com/docs/4.2">Laravel 4.2</a> requires <a href="https://github.com/ijeffro/laralocker/tree/1.0">Laralocker v1.0</a></p>
 <p><a href="https://laravel.com/docs/5.0">Laravel 5+</a> requires <a href="https://github.com/ijeffro/laralocker/">Laralocker v2.0</a></p>
 
 ```bash 
