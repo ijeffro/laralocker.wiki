@@ -58,3 +58,36 @@ You can use either an object or an array when creating or updating a Learning Lo
   ]
 ]
 ```
+
+<h2>Organisation Scopes</h2>
+An organisation scope is a scope that is applied to a user per organisation. Available scopes:
+
+all
+org/public/dashboard/view
+org/public/dashboard/edit
+org/all/dashboard/view
+org/all/dashboard/edit
+org/public/visualisation/view
+org/public/visualisation/edit
+org/all/visualisation/view
+org/all/visualisation/edit
+org/public/journey/view
+org/public/journey/edit
+org/all/journey/view
+org/all/journey/edit
+org/public/statementForwarding/view
+org/public/statementForwarding/edit
+org/all/statementForwarding/view
+org/all/statementForwarding/edit
+org/all/query/view
+org/all/query/edit
+org/all/export/view
+org/all/export/edit
+org/all/download/view
+org/all/download/edit
+org/all/persona/manage
+org/all/store/manage
+org/all/user/manage
+org/all/client/manage
+org/all/role/manage
+org/all/organisation/manage
