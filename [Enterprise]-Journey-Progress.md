@@ -23,8 +23,15 @@ Create a single Learning Locker® client by the client's `$id`.
 LearningLocker::journey()->progress()->create($data);
 ```
 
-<h2>Data Structure</h2>
 
+<h2>Data Structures</h2>
+
+[Learning Locker® Journey Progress Documentation](https://docs.learninglocker.net/http-journey-progress/)
+
+<p>You can use either an object or an array when updating or creating a Learning Locker® User</p>
+
+<details><summary>Example Object</summary>
+<p>
 
 ```json
 {
@@ -46,3 +53,15 @@ LearningLocker::journey()->progress()->create($data);
   }
 }
 ```
+</p>
+</details>
+
+<details><summary>Example Array</summary>
+<p>
+
+```php
+
+```
+
+</p>
+</details>
