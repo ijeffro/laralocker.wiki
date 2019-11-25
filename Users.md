@@ -2,27 +2,41 @@ Get all the Learning Locker® users.
 ```php 
 LearningLocker::users()->get();
 ```
+<br>
 
 Get a single Learning Locker® user by the user's `$id`.
 ```php 
 LearningLocker::user($id)->get();
 ```
+<br>
 
 Delete a single Learning Locker® user by the user's `$id`.
 ```php 
 LearningLocker::user($id)->delete();
 ```
+<br>
 
 Create a single Learning Locker® user by the user's `$id`.
 ```php 
 LearningLocker::user()->create($data);
 ```
+<br>
 
-<h2>Data Structure</h2>
+Update a single Learning Locker® user by the user's `$id`.
+```php 
+LearningLocker::user($id)->update($data);
+```
+<br>
 
 
+<h2>Data Structures</h2>
 
-<h3>Example Object</h3>
+[Learning Locker® Users Documentation](https://docs.learninglocker.net/http-users/)
+
+<p>You can use either an object or an array when updating or creating a Learning Locker® User</p>
+
+<details><summary>Example Object</summary>
+<p>
 
 ```json
 {
@@ -87,7 +101,11 @@ LearningLocker::user()->create($data);
 }
 ```
 
-<h3>Example Array</h3>
+</p>
+</details>
+
+<details><summary>Example Array</summary>
+<p>
 
 ```php
 [
@@ -149,3 +167,7 @@ LearningLocker::user()->create($data);
   ],
   "ownerOrganisation" => "59c2371c16bc715f83c34504"
 ];
+```
+
+</p>
+</details>
