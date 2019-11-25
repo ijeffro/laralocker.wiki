@@ -1,7 +1,7 @@
 Represents an attribute of a [persona](https://github.com/ijeffro/laralocker/wiki/Personas).
 
 It is accessible through the following HTTP interfaces:
-* REST HTTP Interface via `http://www.example.org/api/v2/personaattribute`.
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/personaattribute`.
 <br>
 
 Get all the Learning Locker® persona attributes.
@@ -10,13 +10,13 @@ LearningLocker::personaAttributes()->get();
 ```
 <br>
 
-Get a single Learning Locker® persona attribute with a attribute's `$id`.
+Get a single Learning Locker® persona attribute with a persona attribute's `$id`.
 ```php 
 LearningLocker::personaAttribute($id)->get();
 ```
 <br>
 
-Delete a single Learning Locker® persona attribute with an attribute's `$id`.
+Delete a single Learning Locker® persona attribute with a persoana attribute's `$id`.
 ```php 
 LearningLocker::personaAttribute($id)->delete();
 ```
@@ -28,7 +28,7 @@ LearningLocker::personaAttribute()->create($data);
 ```
 <br>
 
-Update a single Learning Locker® persona attribute with an attribute's `$id` and an array of `$data`.
+Update a single Learning Locker® persona attribute with an persoan attribute's `$id` and an array of `$data`.
 ```php 
 LearningLocker::personaAttribute($id)->update($data);
 ```
