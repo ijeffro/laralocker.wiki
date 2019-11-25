@@ -1,17 +1,3 @@
-
-<p align="center">
-<a href="https://laravel.com/docs/"><img align="center" width="50px" height="56px" src="https://laravel.com/img/logomark.min.svg" alt="Laravel Documentation"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="#"><img align="center" width="25px" height="25px" src="https://www.iconsdb.com/icons/preview/royal-blue/plus-7-xxl.png" alt="plus"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://docs.learninglocker.net/"><img align="center" width="50px" height="56px" src="https://www.ht2labs.com/wp-content/uploads/2019/03/learning-locker-logo-icon.png" alt="Learning Locker Documentation"><a/>
-</p>
-
-<h1 align="center">Laralocker Wiki</h1>
-
-<p align="center">A Laravel package for Learning Locker® the most installed Learning Record Store in the world.</p>
-
-
 <h2>Table of Contents</h2>
 <p><b>1. Setup Instructions</b></p>
   <p>1.1. Package Installation</p>
@@ -76,25 +62,14 @@ use LearningLocker;
 
 
 
+<p align="center">
+<a href="https://laravel.com/docs/"><img align="center" width="50px" height="56px" src="https://laravel.com/img/logomark.min.svg" alt="Laravel Documentation"></a>
+&nbsp;&nbsp;&nbsp;
+<a href="#"><img align="center" width="25px" height="25px" src="https://www.iconsdb.com/icons/preview/royal-blue/plus-7-xxl.png" alt="plus"></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://docs.learninglocker.net/"><img align="center" width="50px" height="56px" src="https://www.ht2labs.com/wp-content/uploads/2019/03/learning-locker-logo-icon.png" alt="Learning Locker Documentation"><a/>
+</p>
 
+<h1 align="center">Laralocker Wiki</h1>
 
-<h3>Clients</h3>
-
-<h3>Dashboards</h3>
-<h3>Downloads</h3>
-<h3>Exports</h3>
-<h3>Journeys</h3>
-<h3>Journeys Progress</h3>
-<h3>Organisations</h3>
-<h3>Personas</h3>
-<h3>Persona Identifier</h3>
-<h3>Persona Attributes</h3>
-<h3>Persona Imports</h3>
-<h3>Queries</h3>
-<h3>Roles</h3>
-<h3>Statements</h3>
-<h3>Statement Forwarding</h3>
-<h3>Stores</h3>
-<h3>Users</h3>
-<h3>Visualisations</h3>
-
+<p align="center">A Laravel package for Learning Locker® the most installed Learning Record Store in the world.</p>
