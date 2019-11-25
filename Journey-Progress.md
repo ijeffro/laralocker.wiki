@@ -1,71 +1,195 @@
+<p>An actor/person’s progress through a journey.</p>
+
+It is accessible through the following HTTP interfaces:
+* REST HTTP Interface via `http://www.example.org/api/v2/journeyProgress`.
+<br>
+
 Get all the Learning Locker® journey's progress.
 ```php 
-LearningLocker::journey()->progress()->get();
+LearningLocker::journey->progress()->get();
 ```
 <br>
 
-Get progress from a single Journey Learning Locker® journey's progress by a Journey's `$id`.
+Get a single Learning Locker® journey progress with a journey progress's `$id`.
 ```php 
 LearningLocker::journeyProgress($id)->get();
 ```
 <br>
 
-Delete a Learning Locker® Journey's Progress by the client's `$id`.
+Delete a Learning Locker® journey progress with a journey progress's `$id`.
 ```php 
 LearningLocker::journeyProgress($id)->delete();
 ```
 <br>
 
-Create a single Learning Locker® client by the client's `$id`.
+Create a single Learning Locker® journey progress with an array of `$data`.
 ```php 
 LearningLocker::journeyProgress()->create($data);
 ```
 <br>
 
-Update a single Learning Locker® journey progress by a journey progress's `$id` and `$data`.
+Update a single Learning Locker® journey progress with a journey progress's `$id` and an array of `$data`.
 ```php 
 LearningLocker::journeyProgress($id)->update($data);
 ```
+<br><br>
+
+
+
+<h2>Data Structure</h2>
+
+<a href="https://docs.learninglocker.net/http-journey-progress/" target="_blank">Learning Locker® [Enterprise] Journey Progress Documentation</a>
 <br>
 
-<h2>Data Structures</h2>
+<p>You can use an array when updating or creating a Learning Locker® Journey Progress</p>
 
-[Learning Locker® [Enterprise] Journey Progress Documentation](https://docs.learninglocker.net/http-journey-progress/)
 
-<p>You can use either an object or an array when updating or creating a Learning Locker® User</p>
-
-<details><summary>Example Object</summary>
-<p>
-
-```json
-{
-  "_id" : "59c2371616bc715f83c34506",
-  "createdAt" : "2017-09-20T09:40:44.962Z",
-  "updatedAt" : "2017-09-20T09:40:58.376Z",
-  "organisation" : "59c2371c16bc715f83c34507",
-  "lrs_id" : "59c2371c16bc715f83c34508",
-  "title" : "Example Client",
-  "scopes" : [
-    "xapi/all",
-    "all"
-  ],
-  "isTrusted" : true,
-  "authority" : "{\"objectType\":\"Agent\",\"name\":\"NewClient\",\"mbox\":\"mailto:hello@learninglocker.net\"}",
-  "api" : {
-    "basic_secret" : "aaa",
-    "basic_key" : "bbb"
-  }
-}
-```
-</p>
-</details>
-
-<details><summary>Example Array</summary>
-<p>
+<details><summary>Journey Progress Example</summary>
 
 ```php
+[
+  "journey" => "59c23527bdf9ac67b2ab5ee6",
+  "organisation" => "59198183d8ea540933227033",
+  "updatedAt" => "2017-09-20T09:56:04.309Z",
+  "createdAt" => "2017-09-20T09:55:52.198Z",
+  "pendingProgress" => [
+    "59c237bebdf9ac67b2ab5ee9" => [
+      "statements" => [
+      ]
+    ],
+    "59c237bebdf9ac67b2ab5eea" => [
+      "statements" => [
 
+      ]
+    ]
+  ],
+  "lockKey" => "571bf02f-d41b-4b31-972d-f092845af816",
+  "duration" => 12133,
+  "startedAt" => "2017-09-20T09:55:50.310Z",
+  "completions" => [
+    [
+      "waypoints" => [
+        "59c237bebdf9ac67b2ab5ee9" => [
+          "completedAt" => "2017-09-20T09:56:02.443Z",
+          "isCompleted" => true,
+          "statements" => [
+            [
+              "timestamp" => "2017-09-20T09:56:02.443Z",
+              "statement" => "59c23b32d138e44d720041a9"
+            ]
+          ],
+          "order" => 1,
+          "waypoint" => "59c237bebdf9ac67b2ab5ee9"
+        ],
+        "59c237bebdf9ac67b2ab5eea" => [
+          "completedAt" => "2017-09-20T09:55:53.799Z",
+          "isCompleted" => true,
+          "statements" => [
+            [
+              "statement" => "59c23b26d138e44a720041ad",
+              "timestamp" => "2017-09-20T09:55:50.310Z"
+            ],
+            [
+              "timestamp" => "2017-09-20T09:55:51.192Z",
+              "statement" => "59c23b27d138e44a720041ae"
+            ],
+            [
+              "statement" => "59c23b28d138e44a720041af",
+              "timestamp" => "2017-09-20T09:55:52.313Z"
+            ],
+            [
+              "timestamp" => "2017-09-20T09:55:52.880Z",
+              "statement" => "59c23b28d138e44a720041b0"
+            ],
+            [
+              "statement" => "59c23b29d138e44a720041b1",
+              "timestamp" => "2017-09-20T09:55:53.799Z"
+            ]
+          ],
+          "order" => 0,
+          "waypoint" => "59c237bebdf9ac67b2ab5eea"
+        ]
+      ],
+      "completedAt" => "2017-09-20T09:56:02.443Z",
+      "isCompleted" => true
+    ]
+  ]
+]
 ```
 
-</p>
+</details>
+
+<details><summary>Journey Progress Model</summary>
+
+```json
+{  
+  "_id":"59c23b28f6463f3569446bdc",
+  "journey":"59c23527bdf9ac67b2ab5ee6",
+  "organisation":"59198183d8ea540933227033",
+  "updatedAt":"2017-09-20T09:56:04.309Z",
+  "createdAt":"2017-09-20T09:55:52.198Z",
+  "pendingProgress":{  
+    "59c237bebdf9ac67b2ab5ee9":{  
+      "statements":[
+      ]
+    },
+    "59c237bebdf9ac67b2ab5eea":{  
+      "statements":[  
+
+      ]
+    }
+  },
+  "lockKey":"571bf02f-d41b-4b31-972d-f092845af816",
+  "duration":12133,
+  "startedAt":"2017-09-20T09:55:50.310Z",
+  "completions":[  
+    {  
+      "waypoints":{  
+        "59c237bebdf9ac67b2ab5ee9":{  
+          "completedAt":"2017-09-20T09:56:02.443Z",
+          "isCompleted":true,
+          "statements":[  
+            {  
+              "timestamp":"2017-09-20T09:56:02.443Z",
+              "statement":"59c23b32d138e44d720041a9"
+            }
+          ],
+          "order":1,
+          "waypoint":"59c237bebdf9ac67b2ab5ee9"
+        },
+        "59c237bebdf9ac67b2ab5eea":{  
+          "completedAt":"2017-09-20T09:55:53.799Z",
+          "isCompleted":true,
+          "statements":[  
+            {  
+              "statement":"59c23b26d138e44a720041ad",
+              "timestamp":"2017-09-20T09:55:50.310Z"
+            },
+            {  
+              "timestamp":"2017-09-20T09:55:51.192Z",
+              "statement":"59c23b27d138e44a720041ae"
+            },
+            {  
+              "statement":"59c23b28d138e44a720041af",
+              "timestamp":"2017-09-20T09:55:52.313Z"
+            },
+            {  
+              "timestamp":"2017-09-20T09:55:52.880Z",
+              "statement":"59c23b28d138e44a720041b0"
+            },
+            {  
+              "statement":"59c23b29d138e44a720041b1",
+              "timestamp":"2017-09-20T09:55:53.799Z"
+            }
+          ],
+          "order":0,
+          "waypoint":"59c237bebdf9ac67b2ab5eea"
+        }
+      },
+      "completedAt":"2017-09-20T09:56:02.443Z",
+      "isCompleted":true
+    }
+  ]
+}
+```
 </details>
