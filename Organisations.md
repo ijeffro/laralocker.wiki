@@ -37,12 +37,6 @@ LearningLocker::organisation($id)->update($data);
 
 <h2>Data Structure</h2>
 
-[Learning Locker® Organisations Documentation](https://docs.learninglocker.net/http-organisations/)
-
-<p>You can use either an object or an array when updating or creating a Learning Locker® Organisation</p>
-
-
-
 <a href="https://docs.learninglocker.net/http-organisations/" target="_blank">Learning Locker® Organisations Documentation</a>
 <br>
 
