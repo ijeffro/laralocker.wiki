@@ -1,8 +1,8 @@
 <p>Represents a unique identifier for a person. Statements that use these identifiers are linked to the persona that the identifier belongs to.</p>
 
 It is accessible through the following HTTP interfaces:
-* REST HTTP Interface via `http://www.example.org/api/v2/personaidentifier.`
-* Upsert HTTP Interface via `http://www.example.org/api/v2/personaidentifier/upsert.`
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/personaidentifier.`
+* <a href="https://docs.learninglocker.net/http-persona-identifiers/#upsert-http-interface">Upsert HTTP Interface</a> via `http://www.example.org/api/v2/personaidentifier/upsert.`
 <br>
 
 
