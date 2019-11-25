@@ -37,7 +37,7 @@ LearningLocker::user($id)->update($data);
 
 <h2>Data Structures</h2>
 
-<a href="https://docs.learninglocker.net/http-clients/" target="_blank">Learning Locker® Clients Documentation</a>
+<a href="https://docs.learninglocker.net/http-users/" target="_blank">Learning Locker® Users Documentation</a>
 <br>
 <p>You can use an array when updating or creating a Learning Locker® User</p>
 
