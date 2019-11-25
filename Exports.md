@@ -1,7 +1,7 @@
 <p>This holds queries which are then used to export data form Learning Locker®.</p>
 
 It is accessible through the following HTTP interfaces:
-* REST HTTP Interface via `http://www.example.org/api/v2/export`.
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/export`.
 <br>
 
 Get all the Learning Locker® exports.
