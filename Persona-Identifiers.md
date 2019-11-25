@@ -8,7 +8,6 @@ It is accessible through the following HTTP interfaces:
 
 Get all the Learning Locker® persona identifiers.
 ```php 
-
 LearningLocker::personaIdentifiers()->get();
 ```
 <br>
