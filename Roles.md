@@ -47,6 +47,7 @@ LearningLocker::role($id)->update($data);
 }
 ```
 
+&nbsp;&nbsp;
 
 <h3>Example Array</h3>
 
@@ -66,6 +67,7 @@ LearningLocker::role($id)->update($data);
 
 <h2>Organisation Scopes</h2>
 <p>An organisation scope is a scope that is applied to a user per organisation. Available scopes:</p>
+&nbsp;&nbsp;
 
 
 ```php
