@@ -1,45 +1,62 @@
-Get all the Learning Locker® downloads.
+<p>A persona represents a person with many identifiers and attributes across systems.</p>
+
+It is accessible through the following HTTP interfaces:
+* REST HTTP Interface via `http://www.example.org/api/v2/persona`.
+<br>
+
+Get all the Learning Locker® personas.
 ```php 
-LearningLocker::organisations()->get();
+LearningLocker::personas()->get();
 ```
 <br>
 
-Get a single Learning Locker® download by the download's `$id`.
+Get a single Learning Locker® persona by the personas's `$id`.
 ```php 
-LearningLocker::organisation($id)->get();
-```
-<br>
-
-Update a single Learning Locker® organisation by a organisation's `$id` and `$data`.
-```php 
-LearningLocker::organisation($id)->update($data);
+LearningLocker::persona($id)->get();
 ```
 <br>
 
 Delete a single Learning Locker® download by the download `$id`.
 ```php 
-LearningLocker::organisation($id)->delete();
+LearningLocker::persona($id)->delete();
 ```
 <br>
 
-Create a single Learning Locker® download by the download `$id`.
+Create a single Learning Locker®  with an array of`$data`.
 ```php 
-LearningLocker::organisation()->create($data);
+LearningLocker::persona()->create($data);
 ```
 <br>
+
+Update a single Learning Locker® persona with a personas's `$id` and an array of `$data`.
+```php 
+LearningLocker::persona($id)->update($data);
+```
+<br><br>
 
 
 <h2>Data Structure</h2>
 
-[Learning Locker® Persona Documentation](https://docs.learninglocker.net/http-personas/)
+<a href="https://docs.learninglocker.net/http-personas/" target="_blank">Learning Locker® Persona Documentation</a>
+<br>
+<p>You can use an array when updating or creating a Learning Locker® Personas</p>
 
-<p>You can use either an object or an array when updating or creating a Learning Locker® Organisation</p>
 
-<details><summary>Example Object</summary>
-<p>
+<details><summary>Persona Example</summary>
+
+```php
+[
+  "_id" => "59c1219936229d4ce9634601",
+  "organisation" => "59c1219936229d4ce9634602",
+  "name" => "Example Persona",
+]
+```
+
+</details>
+
+<details><summary>Persona Model</summary>
 
 ```json
-{
 {
   "_id" : "59c1219936229d4ce9634601",
   "organisation" : "59c1219936229d4ce9634602",
@@ -47,15 +64,5 @@ LearningLocker::organisation()->create($data);
 }
 
 ```
-</p>
-</details>
 
-<details><summary>Example Array</summary>
-<p>
-
-```php
-
-```
-
-</p>
 </details>
