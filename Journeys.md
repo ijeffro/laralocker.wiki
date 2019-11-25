@@ -1,42 +1,71 @@
-Get all the Learning Locker® journey's progress.
+<p>A visualisation of an actor/person’s progress through a journey.</p>
+
+It is accessible through the following HTTP interfaces:
+* REST HTTP Interface via `http://www.example.org/api/v2/journey`.
+<br>
+
+Get all the Learning Locker® journeys.
 ```php 
 LearningLocker::journeys()->get();
 ```
 <br>
 
-Get progress from a single Journey Learning Locker® journey's progress by the client's `$id`.
+Get a single Learning Locker® journey with a journey's `$id`.
 ```php 
 LearningLocker::journey($id)->get();
 ```
 <br>
 
-Delete a single Learning Locker® client by the client's `$id`.
+Delete a single Learning Locker® journey with a journey's `$id`.
 ```php 
 LearningLocker::journey($id)->delete();
 ```
 <br>
 
-Create a single Learning Locker® client by the client's `$id`.
+Create a single Learning Locker® journey an array of `$data`.
 ```php 
 LearningLocker::journey()->create($data);
 ```
 <br>
 
-Update a single Learning Locker® journey by a journey's `$id` and `$data`.
+Update a single Learning Locker® journey with a journey's `$id` and an array of `$data`.
 ```php 
 LearningLocker::journey($id)->update($data);
 ```
-<br>
+<br><br>
 
 
 <h2>Data Structure</h2>
 
-[Learning Locker® [Enterprise] Journeys Documentation](https://docs.learninglocker.net/http-journeys/)
+<a href="https://docs.learninglocker.net/http-journeys/" target="_blank">Learning Locker® [Enterprise] Journeys Documentation</a>
+<br>
+<p>You can use an array when updating or creating a Learning Locker® Journeys</p>
 
-<p>You can use either an object or an array when updating or creating a Learning Locker® User</p>
+<details><summary>Journey Example</summary>
 
-<details><summary>Example Object</summary>
-<p>
+```php
+[
+  "createdAt" =>  "2017-09-20T09:40:44.962Z",
+  "updatedAt" =>  "2017-09-20T09:40:58.376Z",
+  "organisation" =>  "59c2371c16bc715f83c34507",
+  "lrs_id" =>  "59c2371c16bc715f83c34508",
+  "title" =>  "Example Client",
+  "scopes" =>  [
+    "xapi/all",
+    "all"
+  ],
+  "isTrusted" =>  true,
+  "authority" =>  "{\"objectType\":\"Agent\",\"name\":\"NewClient\",\"mbox\":\"mailto:hello@learninglocker.net\"}",
+  "api" =>  [
+    "basic_secret" =>  "aaa",
+    "basic_key" =>  "bbb"
+  ]
+]
+```
+
+</details>
+
+<details><summary>Journey Model</summary>
 
 ```json
 {  
@@ -684,15 +713,8 @@ LearningLocker::journey($id)->update($data);
   "completedAt":"2017-09-20T09:56:02.443Z"
 }
 ```
-</p>
 </details>
 
-<details><summary>Example Array</summary>
-<p>
+<br>
 
-```php
-
-```
-
-</p>
-</details>
+_Please note: Journeys are only available in our Enterprise hosted version of Learning Locker. For more information about the differences, please see <a href="https://www.ht2labs.com/learning-locker-community/overview/">this page</a>._
