@@ -23,6 +23,7 @@ LearningLocker::user()->create($data);
 
 
 <h3>Example Object</h3>
+
 ```json
 {
   "_id" : "59c2371c16bc715f83c34501",
