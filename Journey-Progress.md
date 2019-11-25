@@ -1,7 +1,7 @@
 <p>An actor/person’s progress through a journey.</p>
 
 It is accessible through the following HTTP interfaces:
-* REST HTTP Interface via `http://www.example.org/api/v2/journeyProgress`.
+* REST HTTP Interface via `http://www.example.org/api/v2/journeyProgress'`.
 <br>
 
 Get all the Learning Locker® journey's progress.
@@ -10,13 +10,13 @@ LearningLocker::journeyProgress()->get();
 ```
 <br>
 
-Get a single Learning Locker® journey progress with a journey progress's `$id`.
+Get a single Learning Locker® journey progress with a journey progress' `$id`.
 ```php 
 LearningLocker::journeyProgress($id)->get();
 ```
 <br>
 
-Delete a Learning Locker® journey progress with a journey progress's `$id`.
+Delete a Learning Locker® journey progress with a journey progress' `$id`.
 ```php 
 LearningLocker::journeyProgress($id)->delete();
 ```
@@ -28,7 +28,7 @@ LearningLocker::journeyProgress()->create($data);
 ```
 <br>
 
-Update a single Learning Locker® journey progress with a journey progress's `$id` and an array of `$data`.
+Update a single Learning Locker® journey progress with a journey progress' `$id` and an array of `$data`.
 ```php 
 LearningLocker::journeyProgress($id)->update($data);
 ```
