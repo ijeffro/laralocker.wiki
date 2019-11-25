@@ -6,7 +6,7 @@ It is accessible through the following HTTP interfaces:
 
 Get all the Learning Locker® journey's progress.
 ```php 
-LearningLocker::journey()->progress()->get();
+LearningLocker::journeyProgress()->get();
 ```
 <br>
 
