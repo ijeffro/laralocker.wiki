@@ -1,55 +1,48 @@
+<p>Roles contain a set of permissions, of which then users can be assigned.</p>
+
+It is accessible through the following HTTP interfaces:
+* REST HTTP Interface via `http://www.example.org/api/v2/role`.
+<br>
+
 Get all the Learning Locker® roles.
 ```php 
 LearningLocker::roles()->get();
 ```
-&nbsp;
+<br>
 
-Get a single Learning Locker® role by a role's `$id`.
+Get a single Learning Locker® role with a role's `$id`.
 ```php 
 LearningLocker::role($id)->get();
 ```
-&nbsp;
+<br>
 
-Delete a single Learning Locker® role by a role's `$id`.
+Delete a single Learning Locker® role with a role's `$id`.
 ```php 
 LearningLocker::role($id)->delete();
 ```
-&nbsp;
+<br>
 
-Create a single Learning Locker® role by a role's `$id`.
+Create a single Learning Locker® role with an array of `$data`.
 ```php 
 LearningLocker::role()->create($data);
 ```
-&nbsp;
+<br>
 
-Update a single Learning Locker® role by a role's `$id`.
+Update a single Learning Locker® role with a role's `$id and an array of `$data`.
 ```php 
 LearningLocker::role($id)->update($data);
 ```
-&nbsp;&nbsp;
+<br><br>
+
 
 <h2>Data Structure</h2>
-<p>You can use either an object or an array when creating or updating a Learning Locker® role.</p>
 
-<h3>Example Object</h3>
+<a href="https://docs.learninglocker.net/http-roles/" target="_blank">Learning Locker® Roles Documentation</a>
+<br>
+<p>You can use an array when updating or creating a Learning Locker® Clients</p>
 
-```json
-{
-  "_id" : "59c2371c16bc715f83c34501",
-  "createdAt" : "2017-09-19T12:58:58.884Z",
-  "updatedAt" : "2017-09-19T12:58:58.884Z",
-  "title" : "Example Role",
-  "owner_id" : "59c2371c16bc715f83c34502",
-  "organisation" : "59c2371c16bc715f83c34503",
-  "scopes" : [
-    "all"
-  ]
-}
-```
 
-&nbsp;
-
-<h3>Example Array</h3>
+<details><summary>Role Example</summary>
 
 ```php
 [
@@ -65,10 +58,31 @@ LearningLocker::role($id)->update($data);
 ]
 ```
 
-&nbsp;&nbsp;
+</details>
 
-<h3>Organisation Scopes</h3>
+<details><summary>Role Model</summary>
+
+```json
+{
+  "_id" : "59c2371c16bc715f83c34501",
+  "createdAt" : "2017-09-19T12:58:58.884Z",
+  "updatedAt" : "2017-09-19T12:58:58.884Z",
+  "title" : "Example Role",
+  "owner_id" : "59c2371c16bc715f83c34502",
+  "organisation" : "59c2371c16bc715f83c34503",
+  "scopes" : [
+    "all"
+  ]
+}
+```
+
+</details>
+
+
+<details><summary>Organisation Scopes</summary>
+
 <p>An organisation scope is a scope that is applied to a user per organisation. Available scopes:</p>
+<br>
 
 ```php
 all
@@ -101,3 +115,4 @@ org/all/client/manage
 org/all/role/manage
 org/all/organisation/manage
 ```
+</details>
