@@ -28,7 +28,7 @@ LearningLocker::visualisation()->create($data);
 ```
 <br>
 
-Update a single Learning Locker® visualisation with a visualisation's `$id` and with an array of `$data`.
+Update a single Learning Locker® visualisation with a visualisation's `$id` and an array of `$data`.
 ```php 
 LearningLocker::visualisation($id)->update($data);
 ```
