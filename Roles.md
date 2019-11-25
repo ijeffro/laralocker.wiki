@@ -1,7 +1,7 @@
 <p>Roles contain a set of permissions, of which then users can be assigned.</p>
 
 It is accessible through the following HTTP interfaces:
-* REST HTTP Interface via `http://www.example.org/api/v2/role`.
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/role`.
 <br>
 
 Get all the Learning Locker® roles.
