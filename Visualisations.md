@@ -36,7 +36,7 @@ LearningLocker::visualisation($id)->update($data);
 
 <h2>Data Structure</h2>
 
-<a href="https://docs.learninglocker.net/http-clients/" target="_blank">Learning Locker® Visualisations Documentation</a>
+<a href="https://docs.learninglocker.net/http-visualisations/" target="_blank">Learning Locker® Visualisations Documentation</a>
 <br>
 <p>You can use an array when updating or creating a Learning Locker® Visualisations</p>
 
