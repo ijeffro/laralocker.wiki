@@ -2,6 +2,7 @@ Get all the Learning Locker® Persona Attributes.
 ```php 
 LearningLocker::persona()->attributes()->get();
 ```
+<br>
 
 Get a single Learning Locker® download by the download's `$id`.
 ```php 
@@ -25,6 +26,12 @@ LearningLocker::persona()->attribute()->create($data);
 
 <h2>Data Structure</h2>
 
+[Learning Locker® Persona Attributes Documentation](https://docs.learninglocker.net/http-persona-attributes/)
+
+<p>You can use either an object or an array when updating or creating a Learning Locker® Organisation</p>
+
+<details><summary>Example Object</summary>
+<p>
 
 ```json
 {
@@ -35,3 +42,15 @@ LearningLocker::persona()->attribute()->create($data);
   "value": "brown"
 }
 ```
+</p>
+</details>
+
+<details><summary>Example Array</summary>
+<p>
+
+```php
+
+```
+
+</p>
+</details>
