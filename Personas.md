@@ -1,7 +1,7 @@
 <p>A persona represents a person with many identifiers and attributes across systems.</p>
 
 It is accessible through the following HTTP interfaces:
-* REST HTTP Interface via `http://www.example.org/api/v2/persona`.
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/persona`.
 <br>
 
 Get all the Learning Locker® personas.
