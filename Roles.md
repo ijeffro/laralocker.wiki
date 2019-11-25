@@ -24,7 +24,7 @@ LearningLocker::role($id)->update($data);
 ```
 
 <h2>Data Structure</h2>
-You can use either an object or an array when creating or updating a Learning Locker® Role.
+You can use either an object or an array when creating or updating a Learning Locker® role.
 
 <h3>Example Object</h3>
 
