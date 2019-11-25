@@ -10,13 +10,13 @@ LearningLocker::organisations()->get();
 ```
 <br>
 
-Get a single Learning Locker® organisation with a organisation's `$id`.
+Get a single Learning Locker® organisation with an organisation's `$id`.
 ```php 
 LearningLocker::organisation($id)->get();
 ```
 <br>
 
-Delete a single Learning Locker® organisation with a organisation's `$id`.
+Delete a single Learning Locker® organisation with an organisation's `$id`.
 ```php 
 LearningLocker::organisation($id)->delete();
 ```
@@ -28,7 +28,7 @@ LearningLocker::organisation()->create($data);
 ```
 <br>
 
-Update a single Learning Locker® organisation by a organisation's `$id` and an array of `$data`.
+Update a single Learning Locker® organisation with an organisation's `$id` and an array of `$data`.
 ```php 
 LearningLocker::organisation($id)->update($data);
 ```
