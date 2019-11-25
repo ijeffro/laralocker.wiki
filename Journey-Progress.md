@@ -193,3 +193,5 @@ LearningLocker::journeyProgress($id)->update($data);
 }
 ```
 </details>
+
+_Please note: Journeys are only available in our Enterprise hosted version of Learning Locker. For more information about the differences, please see this page._
