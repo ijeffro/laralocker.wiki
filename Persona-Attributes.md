@@ -1,41 +1,60 @@
-Get all the Learning Locker® Persona Attributes.
+Represents an attribute of a [persona](https://github.com/ijeffro/laralocker/wiki/Personas).
+
+It is accessible through the following HTTP interfaces:
+* REST HTTP Interface via `http://www.example.org/api/v2/personaattribute`.
+<br>
+
+Get all the Learning Locker® persona attributes.
 ```php 
-LearningLocker::persona()->attributes()->get();
+LearningLocker::personaAttributes()->get();
 ```
 <br>
 
-Get a single Learning Locker® download by the download's `$id`.
+Get a single Learning Locker® persona attribute with a persona attribute's `$id`.
 ```php 
-LearningLocker::persona($id)->attributes()->get();
-```
-<br>
-
-Update a single Learning Locker® persona attribute by a persona attributes `$id` and `$data`.
-```php 
-LearningLocker::persona()->attribute($id)->update($data);
+LearningLocker::personaAttribute($id)->get();
 ```
 <br>
 
 Delete a single Learning Locker® download by the download `$id`.
 ```php 
-LearningLocker::persona($id)->attribute()->delete();
+LearningLocker::personaAttribute($id)->delete();
 ```
 <br>
 
-Create a single Learning Locker® download by the download `$id`.
+Create a single Learning Locker® persona attribute with an array of `$data`.
 ```php 
-LearningLocker::persona()->attribute()->create($data);
+LearningLocker::personaAttribute()->create($data);
 ```
 <br>
+
+Update a single Learning Locker® persona attribute with a persona attribute's `$id` and an array of `$data`.
+```php 
+LearningLocker::personaAttribute($id)->update($data);
+```
+<br><br>
+
 
 <h2>Data Structure</h2>
 
-[Learning Locker® Persona Attributes Documentation](https://docs.learninglocker.net/http-persona-attributes/)
+<a href="https://docs.learninglocker.net/http-persona-attributes/" target="_blank">Learning Locker® Persona Attributes Documentation</a>
+<br>
+<p>You can use an array when updating or creating a Learning Locker® Personas</p>
 
-<p>You can use either an object or an array when updating or creating a Learning Locker® Organisation</p>
+<details><summary>Persona Attribute Example</summary>
 
-<details><summary>Example Object</summary>
-<p>
+```php
+[
+  'organisation' => '59c1219936229d4ce9634602',
+  'personaId' => '59c1219936229d4ce9634603',
+  'key' => 'hair-colour',
+  'value' => 'brown',
+]
+```
+
+</details>
+
+<details><summary>Persona Attribute Model</summary>
 
 ```json
 {
@@ -46,15 +65,5 @@ LearningLocker::persona()->attribute()->create($data);
   "value": "brown"
 }
 ```
-</p>
-</details>
 
-<details><summary>Example Array</summary>
-<p>
-
-```php
-
-```
-
-</p>
 </details>
