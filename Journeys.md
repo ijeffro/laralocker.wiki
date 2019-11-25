@@ -45,11 +45,9 @@ LearningLocker::journey($id)->update($data);
 
 ```php
 [
-  'owner' => 
-  [
+  'owner' => [
     'trackBy' => 'actor',
-    'ident' => 
-    [
+    'ident' => [
       'account' => [
         'homePage' => 'http://www.dave.com',
         'name' => 'Dave',
@@ -57,10 +55,8 @@ LearningLocker::journey($id)->update($data);
       'objectType' => 'Agent',
     ],
   ],
-  'attempt' => 
-  [
-    'waypoints' => 
-    [
+  'attempt' => [
+    'waypoints' => [
       0 => [
         'completedAt' => '2017-09-20T09:56:02.443Z',
         'isCompleted' => true,
@@ -606,8 +602,7 @@ LearningLocker::journey($id)->update($data);
     'completedAt' => '2017-09-20T09:56:02.443Z',
     'isCompleted' => true,
   ],
-  'journey' => 
-  [
+  'journey' => [
     '_id' => '59c23527bdf9ac67b2ab5ee6',
     'createdAt' => '2017-01-01T00:00:00.000Z',
     'updatedAt' => '2017-09-20T09:55:24.715Z',
@@ -616,8 +611,7 @@ LearningLocker::journey($id)->update($data);
     'organisation' => '59198183d8ea540933227033',
     '__v' => 2,
     'isPublic' => true,
-    'recalculateStatus' => 
-    [
+    'recalculateStatus' => [
       'remainingCount' => 0,
       'totalCount' => 0,
       'inProgress' => false,
@@ -625,8 +619,7 @@ LearningLocker::journey($id)->update($data);
     'trackBy' => 'actor',
     'isRepeatable' => false,
     'isSequential' => true,
-    'outcomes' => 
-    [
+    'outcomes' => [
       0 => [
         'description' => 'POST to my endpoint',
         'callback' => 'https://requestb.in/t6lzcgt6',
@@ -642,8 +635,7 @@ LearningLocker::journey($id)->update($data);
         'isActive' => true,
       ],
     ],
-    'waypoints' => 
-    [
+    'waypoints' => [
       0 => [
         'conditions' => [
           'statement.verb.id' => 'http://adlnet.gov/expapi/verbs/commented',
@@ -668,8 +660,7 @@ LearningLocker::journey($id)->update($data);
         'id' => '59c237bebdf9ac67b2ab5ee9',
       ],
     ],
-    'sources' => 
-    [
+    'sources' => [
       0 => '111aaa1111a111111aa11111',
       1 => '111aaa1111a111111aa11112',
       2 => '5943782ac3f34065c7b4132a',
