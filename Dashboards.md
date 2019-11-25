@@ -1,7 +1,7 @@
 <p>Details of dashboards.</p>
 
 It is accessible through the following HTTP interfaces:
-* REST HTTP Interface via `http://www.example.org/api/v2/dashboard`.
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/dashboard`.
 <br>
 
 Get all the Learning Locker® dashboards.
