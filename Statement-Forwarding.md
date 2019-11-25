@@ -6,13 +6,13 @@ It is accessible through the following HTTP interfaces:
 
 Get all the Learning Locker® statement forwarding.
 ```php 
-LearningLocker::statement()->forwarding()->get();
+LearningLocker::statementForwarding()->get();
 ```
 <br>
 
 Get a single Learning Locker® statement forwarding with a statement forwarding's `$id`.
 ```php 
-LearningLocker::statement($id)->forwarding()->get();
+LearningLocker::statementForwarding($id)->get();
 ```
 <br>
 
