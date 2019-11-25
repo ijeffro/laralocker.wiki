@@ -25,6 +25,12 @@ LearningLocker::journey()->create($data);
 
 <h2>Data Structure</h2>
 
+[Learning Locker® [Enterprise] Journeys Documentation](https://docs.learninglocker.net/http-journeys/)
+
+<p>You can use either an object or an array when updating or creating a Learning Locker® User</p>
+
+<details><summary>Example Object</summary>
+<p>
 
 ```json
 {  
@@ -672,3 +678,15 @@ LearningLocker::journey()->create($data);
   "completedAt":"2017-09-20T09:56:02.443Z"
 }
 ```
+</p>
+</details>
+
+<details><summary>Example Array</summary>
+<p>
+
+```php
+
+```
+
+</p>
+</details>
