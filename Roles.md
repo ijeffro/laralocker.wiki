@@ -23,21 +23,28 @@ LearningLocker::role()->create($data);
 
 ```json
 {
-  "_id" : "59c2371616bc715f83c34506",
-  "createdAt" : "2017-09-20T09:40:44.962Z",
-  "updatedAt" : "2017-09-20T09:40:58.376Z",
-  "organisation" : "59c2371c16bc715f83c34507",
-  "lrs_id" : "59c2371c16bc715f83c34508",
-  "title" : "Example Client",
+  "_id" : "59c2371c16bc715f83c34501",
+  "createdAt" : "2017-09-19T12:58:58.884Z",
+  "updatedAt" : "2017-09-19T12:58:58.884Z",
+  "title" : "Example Role",
+  "owner_id" : "59c2371c16bc715f83c34502",
+  "organisation" : "59c2371c16bc715f83c34503",
   "scopes" : [
-    "xapi/all",
     "all"
-  ],
-  "isTrusted" : true,
-  "authority" : "{\"objectType\":\"Agent\",\"name\":\"NewClient\",\"mbox\":\"mailto:hello@learninglocker.net\"}",
-  "api" : {
-    "basic_secret" : "aaa",
-    "basic_key" : "bbb"
-  }
+  ]
 }
+```
+
+```php
+[
+  "_id" => "59c2371c16bc715f83c34501",
+  "createdAt" => "2017-09-19T12:58:58.884Z",
+  "updatedAt" => "2017-09-19T12:58:58.884Z",
+  "title" => "Example Role",
+  "owner_id" => "59c2371c16bc715f83c34502",
+  "organisation" => "59c2371c16bc715f83c34503",
+  "scopes" => [
+    "all"
+  ]
+]
 ```
