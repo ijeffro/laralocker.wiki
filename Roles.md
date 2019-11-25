@@ -27,6 +27,7 @@ LearningLocker::role($id)->update($data);
 You can use either an object or an array when creating or updating a Learning Locker® Role.
 
 <h3>Example Object</h3>
+
 ```json
 {
   "_id" : "59c2371c16bc715f83c34501",
@@ -43,6 +44,7 @@ You can use either an object or an array when creating or updating a Learning Lo
 
 
 <h3>Example Array</h3>
+
 ```php
 [
   "_id" => "59c2371c16bc715f83c34501",
