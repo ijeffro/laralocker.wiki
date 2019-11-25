@@ -30,8 +30,9 @@ LearningLocker::role($id)->update($data);
 
 <h2>Data Structure</h2>
 <p>You can use either an object or an array when creating or updating a Learning Locker® role.</p>
+&nbsp;&nbsp;
 
-<h3>Example Object</h3>
+<h3>Example Object</h3> &nbsp;
 
 ```json
 {
@@ -49,7 +50,7 @@ LearningLocker::role($id)->update($data);
 
 &nbsp;&nbsp;
 
-<h3>Example Array</h3>
+<h3>Example Array</h3> &nbsp;
 
 ```php
 [
@@ -68,7 +69,6 @@ LearningLocker::role($id)->update($data);
 <h2>Organisation Scopes</h2>
 <p>An organisation scope is a scope that is applied to a user per organisation. Available scopes:</p>
 &nbsp;&nbsp;
-
 
 ```php
 all
