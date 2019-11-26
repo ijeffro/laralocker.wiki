@@ -1,67 +1,4 @@
-<h2>Table of Contents</h2>
-<p><b>1. Setup Instructions</b></p>
-  <p>1.1. Package Installation</p>
-<p><b>2. Usage Instructions</b></p>
-  <p>2.1. <a href="https://github.com/ijeffro/laralocker/wiki/Clients">Clients</a></p>
-  <p>2.2. <a href="https://github.com/ijeffro/laralocker/wiki/Dashboards">Dashboards</a></p>
-  <p>2.3. <a href="https://github.com/ijeffro/laralocker/wiki/Downloads">Downloads</a></p>
-  <p>2.4. <a href="https://github.com/ijeffro/laralocker/wiki/Exports">Exports</a></p>
-  <p>2.5. <a href="https://github.com/ijeffro/laralocker/wiki/Journey-Progress">Journey Progress</a></p>
-  <p>2.6. <a href="https://github.com/ijeffro/laralocker/wiki/Journeys">Journeys</a></p>
-  <p>2.7. <a href="https://github.com/ijeffro/laralocker/wiki/Organisations">Organisations</a></p>
-  <p>2.8. <a href="https://github.com/ijeffro/laralocker/wiki/Persona-Attributes">Persona Attributes</a></p>
-  <p>2.9. <a href="https://github.com/ijeffro/laralocker/wiki/Persona-Identifiers">Persona Identifiers</a></p>
-  <p>2.9. <a href="https://github.com/ijeffro/laralocker/wiki/Personas">Persona</a></p>
-  <p>2.10. <a href="https://github.com/ijeffro/laralocker/wiki/Queries">Queries</a></p>
-  <p>2.11. <a href="https://github.com/ijeffro/laralocker/wiki/Roles">Roles</a></p>
-  <p>2.12. <a href="https://github.com/ijeffro/laralocker/wiki/Statements">Statements</a></p>
-  <p>2.13. <a href="https://github.com/ijeffro/laralocker/wiki/Stores">Stores</a></p>
-  <p>2.14. <a href="https://github.com/ijeffro/laralocker/wiki/Users">Users</a></p>
-  <p>2.15. <a href="https://github.com/ijeffro/laralocker/wiki/Visualisations">Visualisations</a></p>
-
-<h2>Package Installation</h2>
-
-<p><a href="https://laravel.com/docs/4.2">Laravel 4.2</a> requires <a href="https://github.com/ijeffro/laralocker/tree/1.0">Laralocker v1.0</a></p>
-<p><a href="https://laravel.com/docs/5.0">Laravel 5+</a> requires <a href="https://github.com/ijeffro/laralocker/">Laralocker v2.0</a></p>
-
-```bash 
-composer require ijeffro/laralocker
-```
-
-<h2>Package Usage</h2>
-<p>Use the Learning Locker Facade to access the (LRS) Learning Locker®</p>
-
-``` php
-use LearningLocker;
-```
-
-<h2>Learning Locker®</h2>
-
-<p>The table below describes the routes that the HTTP interface provides. This interface is available for all models in Learning Locker®.The table below lists the models supported by REST HTTP interface.</p>
-
-<p>To access this interface, you must additionally supply your Basic Auth details with each request in the Authorization header. Your Basic Auth details can be found under Settings > Clients.</p>
-     
-
-| Name	                     | API Model Name           | Description                                    |
-|----------------------------|--------------------------|------------------------------------------------|
-|  <a href="#client">Client</a>                     | `client`                 | Credentials that access HTTP Interfaces.       |
-| Dashboard                  | `dashboard`              | Customisable grid of visualisations.           |
-| Download                   | `download`               | Record of downloaded exports.                  |
-| Export                     | `export`                 | Template for exporting statements.             |
-| Journey                    | `journey`                | Journeys visualisation.                        |
-| Journey Progress           | `journeyprogress`        | Journey progress.                              |
-| Organisation               | `organisation`           | Container of clients, users and stores.        |
-| Persona                    | `persona`                | Person with many identifiers and attributes.   |
-| Persona Identifier         | `personaidentifier`      | Unique xAPI identifier for a persona.          |
-| Persona Attribute          | `personaattribute`       | Attribute of a persona.                        |
-| Query                      | `query`                  | Saved filter for statements.                   |
-| Role                       | `role`                   | User permissions for accessing data.           |
-| Store - (LRS)              | `store`                  | Container for xAPI data.                       |
-| User                       | `user`                   | Login details for accessing the UI.            |
-| Visualisation              | `visualisation`          | Graphical view of statements.                  |
-
-
-
+<br>
 <p align="center">
 <a href="https://laravel.com/docs/"><img align="center" width="50px" height="56px" src="https://laravel.com/img/logomark.min.svg" alt="Laravel Documentation"></a>
 &nbsp;&nbsp;&nbsp;
@@ -70,6 +7,46 @@ use LearningLocker;
 <a href="https://docs.learninglocker.net/"><img align="center" width="50px" height="56px" src="https://www.ht2labs.com/wp-content/uploads/2019/03/learning-locker-logo-icon.png" alt="Learning Locker Documentation"><a/>
 </p>
 
-<h1 align="center">Laralocker</h1>
 
-<p align="center">A Laravel package for the Learning Locker® the most installed Learning Record Store in the world. LaraLocker is the bridge between Laravel and Learning Locker® providing a PHP Client for the Learning Locker® API with Laravel support.</p>
+<h2>Setup Instructions</h2>
+
+Laralocker is a simple PHP Client bridging the gap between [Laravel](https://laravel.com/) The PHP Framework for Web Artisans and [Learning Locker®](https://docs.learninglocker.net/) the most installed Learning Record Store in the world.
+<br><br>
+
+<h3>Package Installation</h3>
+
+[Laravel 4.2](https://laravel.com/docs/4.2) requires [Laralocker v1.0](https://github.com/ijeffro/laralocker/tree/1.0)
+
+[Laravel 5x](https://laravel.com/docs/5.0) requires [Laralocker v2.0](https://github.com/ijeffro/laralocker/tree/2.0)
+
+```bash 
+composer require ijeffro/laralocker
+```
+<br>
+
+<h3>Package Usage</h3>
+<p>Use the Learning Locker Facade to access the (LRS) Learning Locker®</p>
+
+``` php
+use LearningLocker;
+```
+<br>
+
+<h2>Usage Instructions</h2>
+
+  * [Clients](https://github.com/ijeffro/laralocker/wiki/Clients)
+  * [Dashboard](https://github.com/ijeffro/laralocker/wiki/Dashboards)
+  * [Downloads](https://github.com/ijeffro/laralocker/wiki/Downloads)
+  * [Exports](https://github.com/ijeffro/laralocker/wiki/Exports)
+  * [Journey Progress](https://github.com/ijeffro/laralocker/wiki/Journey-Progress)
+  * [Journeys](https://github.com/ijeffro/laralocker/wiki/Journeys)
+  * [Organisations](https://github.com/ijeffro/laralocker/wiki/Organisations)
+  * [Persona Attributes](https://github.com/ijeffro/laralocker/wiki/Persona-Attributes)
+  * [Persona Identifiers](https://github.com/ijeffro/laralocker/wiki/Persona-Identifiers)
+  * [Personas](https://github.com/ijeffro/laralocker/wiki/Personas)
+  * [Queries](https://github.com/ijeffro/laralocker/wiki/Queries)
+  * [Roles](https://github.com/ijeffro/laralocker/wiki/Roles)
+  * [Statements](https://github.com/ijeffro/laralocker/wiki/Statements)
+  * [Stores](https://github.com/ijeffro/laralocker/wiki/Stores)
+  * [Users](https://github.com/ijeffro/laralocker/wiki/Users)
+  * [Visualisations](https://github.com/ijeffro/laralocker/wiki/Journeys)
