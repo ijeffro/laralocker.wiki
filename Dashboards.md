@@ -69,6 +69,7 @@ LearningLocker::dashboard($id)->update($data);
 ]
 ```
 
+_Please note that an `organisation id` is obtained via the client's key a secret unless otherwise specified in the request payload._
 </details>
 
 
