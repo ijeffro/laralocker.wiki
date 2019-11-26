@@ -17,7 +17,7 @@ Laralocker is a simple PHP Client bridging the gap between [Laravel](https://lar
 
 [Laravel 4.2](https://laravel.com/docs/4.2) requires [Laralocker v1.0](https://github.com/ijeffro/laralocker/tree/1.0)
 
-[Laravel 5x](https://laravel.com/docs/5.0) requires [Laralocker v2.0](https://github.com/ijeffro/laralocker/tree/2.0)
+[Laravel 5.x](https://laravel.com/docs/5.0) requires [Laralocker v2.0](https://github.com/ijeffro/laralocker/tree/2.0)
 
 ```bash 
 composer require ijeffro/laralocker
