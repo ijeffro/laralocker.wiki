@@ -1,4 +1,5 @@
 <br>
+
 <p align="center">
 <a href="https://laravel.com/docs/"><img align="center" width="50px" height="56px" src="https://laravel.com/img/logomark.min.svg" alt="Laravel Documentation"></a>
 &nbsp;&nbsp;&nbsp;
@@ -7,11 +8,16 @@
 <a href="https://docs.learninglocker.net/"><img align="center" width="50px" height="56px" src="https://www.ht2labs.com/wp-content/uploads/2019/03/learning-locker-logo-icon.png" alt="Learning Locker Documentation"><a/>
 </p>
 
+<h1 align="center">Laralocker</h1>
+
+<p align="center">A simple PHP Client bridging the gap between <a href="https://laravel.com/">Laravel</a> The PHP Framework for Web Artisans and <a href="https://docs.learninglocker.net/">Learning Locker®</a> the most installed Learning Record Store in the world.</p>
+<br>
+
 
 <h2>Setup Instructions</h2>
 
-Laralocker is a simple PHP Client bridging the gap between [Laravel](https://laravel.com/) The PHP Framework for Web Artisans and [Learning Locker®](https://docs.learninglocker.net/) the most installed Learning Record Store in the world.
-<br><br>
+Start by installing Laralocker via [composer](https://getcomposer.org/) to begin the setup process.
+<br>
 
 <h3>Package Installation</h3>
 
@@ -22,7 +28,7 @@ Laralocker is a simple PHP Client bridging the gap between [Laravel](https://lar
 ```bash 
 composer require ijeffro/laralocker
 ```
-<br>
+
 
 <h3>Package Usage</h3>
 <p>Use the Learning Locker Facade to access the (LRS) Learning Locker®</p>
