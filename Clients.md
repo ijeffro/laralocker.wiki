@@ -52,7 +52,7 @@ LearningLocker::client($id)->update($data);
 [
   "createdAt" =>  "2017-09-20T09:40:44.962Z",
   "updatedAt" =>  "2017-09-20T09:40:58.376Z",
-  "organisation" =>  "59c2371c16bc715f83c34507",
+  "organisation" =>  "59c2371c16bc715f83c34507", // Identified by client key and secret
   "lrs_id" =>  "59c2371c16bc715f83c34508",
   "title" =>  "Example Client",
   "scopes" =>  [
