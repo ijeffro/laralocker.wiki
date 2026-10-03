@@ -1,3 +1,5 @@
+> **Learning Locker Enterprise only.** Journeys are not in the open-source Learning Locker, so LaraLocker has no dedicated methods for them. Reach them through `LearningLocker::resource()` as below.
+
 <p>A visualisation of an actor/person’s progress through a journey.</p>
 
 It is accessible through the following HTTP interfaces:
@@ -6,31 +8,31 @@ It is accessible through the following HTTP interfaces:
 
 Get all the Learning Locker® journeys.
 ```php 
-LearningLocker::journeys()->get();
+LearningLocker::resource('journey')->get();
 ```
 <br>
 
 Get a single Learning Locker® journey with a journey's `$id`.
 ```php 
-LearningLocker::journey($id)->get();
+LearningLocker::resource('journey', $id)->get();
 ```
 <br>
 
 Delete a single Learning Locker® journey with a journey's `$id`.
 ```php 
-LearningLocker::journey($id)->delete();
+LearningLocker::resource('journey', $id)->delete();
 ```
 <br>
 
 Create a single Learning Locker® journey an array of `$data`.
 ```php 
-LearningLocker::journey()->create($data);
+LearningLocker::resource('journey')->create($data);
 ```
 <br>
 
 Update a single Learning Locker® journey with a journey's `$id` and an array of `$data`.
 ```php 
-LearningLocker::journey($id)->update($data);
+LearningLocker::resource('journey', $id)->update($data);
 ```
 <br><br>
 

@@ -1,7 +1,7 @@
-<p>Represents a CSV import (typically from a HR system) containing <a href="href="https://github.com/ijeffro/laralocker/wiki/Persona-Identifiers">persona identifiers</a> and their <a href="https://github.com/ijeffro/laralocker/wiki/Persona-Attributes">attributes</a>.</p>
+<p>Represents a CSV import (typically from a HR system) containing <a href="https://github.com/ijeffro/laralocker/wiki/Persona-Identifiers">persona identifiers</a> and their <a href="https://github.com/ijeffro/laralocker/wiki/Persona-Attributes">attributes</a>.</p>
 
 It is accessible through the following HTTP interfaces:
-* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via - `http://www.example.org/api/v2/personasImport`.
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/personasimport`.
 <br>
 
 <p>To import a CSV via the API, you need to make the three requests below in order.</p>

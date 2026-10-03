@@ -1,61 +1,80 @@
-<br>
+LaraLocker is a Laravel API connector for [Learning Locker®](https://docs.learninglocker.net/), the open-source Learning Record Store. It wraps Learning Locker's management API (`/api/v2/…`) and its xAPI endpoint (`/data/xAPI/…`). It adds no routes, controllers or tables to your app.
 
-<p align="center">
-<a href="https://laravel.com/docs/"><img align="center" width="50px" height="56px" src="https://laravel.com/img/logomark.min.svg" alt="Laravel Documentation"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="#"><img align="center" width="25px" height="25px" src="https://www.iconsdb.com/icons/preview/royal-blue/plus-7-xxl.png" alt="plus"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://docs.learninglocker.net/"><img align="center" width="50px" height="56px" src="https://www.ht2labs.com/wp-content/uploads/2019/03/learning-locker-logo-icon.png" alt="Learning Locker Documentation"><a/>
-</p>
+## Requirements
 
-<h2>About</h2>
+| LaraLocker | PHP | Laravel |
+| --- | --- | --- |
+| 3.x | 8.2+ | 12, 13 |
+| 2.0 branch and master (unmaintained) | 5.6+ | 4.2 – 6 |
+| 1.0 branch (unmaintained) | 5.4+ | 4.2 |
 
-Laralocker is a simple PHP Client which bridges the gap between [Laravel](https://laravel.com/) The PHP Framework for Web Artisans and [Learning Locker®](https://docs.learninglocker.net/) the most installed Learning Record Store in the world.</p>
-<br>
+Learning Locker v2 or later, self-hosted or SaaS.
 
+## Installation
 
-<h2>Setup Instructions</h2>
-
-Start by installing Laralocker via [composer](https://getcomposer.org/) to begin the setup process.
-<br>
-
-<h3>Package Installation</h3>
-
-[Laravel 4.2](https://laravel.com/docs/4.2) requires [Laralocker v1.0](https://github.com/ijeffro/laralocker/tree/1.0)
-
-[Laravel 5.x](https://laravel.com/docs/5.0) requires [Laralocker v2.0](https://github.com/ijeffro/laralocker/tree/2.0)
-
-```bash 
+```bash
 composer require ijeffro/laralocker
 ```
 
+Package discovery registers the service provider and the `LearningLocker` and `xAPI` facades.
 
-<h3>Package Usage</h3>
-<p>Use the Learning Locker Facade to access the (LRS) Learning Locker®</p>
+## Configuration
 
-``` php
-use LearningLocker;
+In Learning Locker, open **Settings → Clients** and create a client. Give it **API All** for the management API and **xAPI All** (or xAPI read/write) for statements. Then add it to `.env`:
+
+```env
+LEARNING_LOCKER_URL=https://your-learning-locker.example.com
+LEARNING_LOCKER_KEY=your-client-key
+LEARNING_LOCKER_SECRET=your-client-secret
 ```
-<br>
 
-<h2>Usage Instructions</h2>
+`LEARNING_LOCKER_URL` is the root of the install, without `/api` or `/data/xAPI`.
 
-  * [Clients](https://github.com/ijeffro/laralocker/wiki/Clients)
-  * [Dashboard](https://github.com/ijeffro/laralocker/wiki/Dashboards)
-  * [Downloads](https://github.com/ijeffro/laralocker/wiki/Downloads)
-  * [Exports](https://github.com/ijeffro/laralocker/wiki/Exports)
-  * [Journey Progress](https://github.com/ijeffro/laralocker/wiki/Journey-Progress)
-  * [Journeys](https://github.com/ijeffro/laralocker/wiki/Journeys)
-  * [Organisations](https://github.com/ijeffro/laralocker/wiki/Organisations)
-  * [Persona Attributes](https://github.com/ijeffro/laralocker/wiki/Persona-Attributes)
-  * [Persona Identifiers](https://github.com/ijeffro/laralocker/wiki/Persona-Identifiers)
-  * [Personas](https://github.com/ijeffro/laralocker/wiki/Personas)
-  * [Queries](https://github.com/ijeffro/laralocker/wiki/Queries)
-  * [Roles](https://github.com/ijeffro/laralocker/wiki/Roles)
-  * [Statements](https://github.com/ijeffro/laralocker/wiki/Statements)
-  * [Stores](https://github.com/ijeffro/laralocker/wiki/Stores)
-  * [Users](https://github.com/ijeffro/laralocker/wiki/Users)
-  * [Visualisations](https://github.com/ijeffro/laralocker/wiki/Journeys)
+Optional settings:
 
+| `.env` | Config key | Default |
+| --- | --- | --- |
+| `LEARNING_LOCKER_TIMEOUT` | `laralocker.timeout` | `30` seconds |
+| `LEARNING_LOCKER_LANGUAGE` | `laralocker.xapi.language` | `en-GB` |
+| `LEARNING_LOCKER_ACTOR_HOMEPAGE` | `laralocker.xapi.homepage` | `APP_URL` |
 
-<br>
+To edit the config file itself:
+
+```bash
+php artisan vendor:publish --tag=laralocker-config
+```
+
+## Checking the connection
+
+```php
+use LearningLocker;
+
+LearningLocker::ping();        // true when Learning Locker answers on /api
+LearningLocker::clientInfo();  // the client behind the key and secret, with its scopes
+LearningLocker::about();       // the xAPI versions the LRS speaks
+```
+
+If `clientInfo()` throws with a 401, the key or secret is wrong or the client is disabled.
+
+## Using it
+
+Every model page follows the same pattern. The plural method lists, and the singular method takes an `_id`:
+
+```php
+LearningLocker::stores()->get();
+LearningLocker::store($id)->get();
+LearningLocker::store()->create($data);
+LearningLocker::store($id)->update($data);
+LearningLocker::store($id)->delete();
+```
+
+Responses are decoded arrays. Failures throw a `LearningLockerException`. See [[Errors]].
+
+- [[Querying]]: filters, sorting, paging, counts, aggregation
+- [[xAPI Statements|xAPI-Statements]]: sending and reading statements
+- [[Errors]]: exceptions and faking Learning Locker in tests
+- [[Upgrade guide|Upgrade-guide]]: moving from the 1.0 and 2.0 branches
+
+**Models:** [[Clients]] · [[Dashboards]] · [[Downloads]] · [[Exports]] · [[Organisations]] · [[Personas]] · [[Persona Attributes|Persona-Attributes]] · [[Persona Identifiers|Persona-Identifiers]] · [[Persona Imports|Persona-Imports]] · [[Queries]] · [[Roles]] · [[Statements]] · [[Statement Forwarding|Statement-Forwarding]] · [[Stores]] · [[Users]] · [[Visualisations]]
+
+**Enterprise only:** [[Journeys]] · [[Journey Progress|Journey-Progress]]

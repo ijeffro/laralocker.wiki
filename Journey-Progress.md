@@ -1,36 +1,38 @@
+> **Learning Locker Enterprise only.** Journey progress is not in the open-source Learning Locker, so LaraLocker has no dedicated methods for them. Reach them through `LearningLocker::resource()` as below.
+
 <p>An actor/person’s progress through a journey.</p>
 
 It is accessible through the following HTTP interfaces:
-* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/journeyProgress'`.
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/journeyprogress`.
 <br>
 
 Get all the Learning Locker® journey progress'.
 ```php 
-LearningLocker::journeyProgress()->get();
+LearningLocker::resource('journeyprogress')->get();
 ```
 <br>
 
 Get a single Learning Locker® journey progress with a journey progress' `$id`.
 ```php 
-LearningLocker::journeyProgress($id)->get();
+LearningLocker::resource('journeyprogress', $id)->get();
 ```
 <br>
 
 Delete a Learning Locker® journey progress with a journey progress' `$id`.
 ```php 
-LearningLocker::journeyProgress($id)->delete();
+LearningLocker::resource('journeyprogress', $id)->delete();
 ```
 <br>
 
 Create a single Learning Locker® journey progress with an array of `$data`.
 ```php 
-LearningLocker::journeyProgress()->create($data);
+LearningLocker::resource('journeyprogress')->create($data);
 ```
 <br>
 
 Update a single Learning Locker® journey progress with a journey progress' `$id` and an array of `$data`.
 ```php 
-LearningLocker::journeyProgress($id)->update($data);
+LearningLocker::resource('journeyprogress', $id)->update($data);
 ```
 <br><br>
 

@@ -1,8 +1,8 @@
 <p>Represents a unique identifier for a person. Statements that use these identifiers are linked to the persona that the identifier belongs to.</p>
 
 It is accessible through the following HTTP interfaces:
-* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/personaidentifier.`
-* <a href="https://docs.learninglocker.net/http-persona-identifiers/#upsert-http-interface">Upsert HTTP Interface</a> via `http://www.example.org/api/v2/personaidentifier/upsert.`
+* <a href="https://docs.learninglocker.net/http-rest/">REST HTTP Interface</a> via `http://www.example.org/api/v2/personaIdentifier`
+* <a href="https://docs.learninglocker.net/http-persona-identifiers/#upsert-http-interface">Upsert HTTP Interface</a> via `http://www.example.org/api/v2/personaIdentifier/upsert`
 <br>
 
 
@@ -30,47 +30,65 @@ LearningLocker::personaIdentifier($id)->update($data);
 ```
 <br>
 
-Create a single Learning Locker® persona identifier with an array of `$data`.
+Find the identifier with this ifi, or create it for the persona with this `$id`.
 ```php
-LearningLocker::persona($id)->identifier()->create($data);
+LearningLocker::personaIdentifiers()->upsert(['key' => 'mbox', 'value' => 'mailto:user@example.org'], $id);
 ```
 <br>
 
-Create an account persona identifier with a persona's `$id` an array of `$data`.
+Create a single Learning Locker® persona identifier with an array of `$data`.
 ```php
-LearningLocker::persona($id)->identifier()->create([
-  "key" => "account",
-  "value" => [
-    "homePage" => "https://www.example.com",
-    "name" => "example-user",
+LearningLocker::personaIdentifier()->create($data);
+```
+<br>
+
+Create an account persona identifier for the persona with this `$id`.
+```php
+LearningLocker::personaIdentifier()->create([
+  "persona" => $id,
+  "ifi" => [
+    "key" => "account",
+    "value" => [
+      "homePage" => "https://www.example.com",
+      "name" => "example-user",
+    ],
   ],
 ]);
 ```
 <br>
 
-Create a mbox sha1sum persona identifier with a persona's `$id` an array of `$data`.
+Create a mbox sha1sum persona identifier for the persona with this `$id`.
 ```php
-LearningLocker::persona($id)->identifier()->create([
-  "key" => "mbox_sha1sum",
-  "value" => sha1('mailto:user@example.org'),
+LearningLocker::personaIdentifier()->create([
+  "persona" => $id,
+  "ifi" => [
+    "key" => "mbox_sha1sum",
+    "value" => sha1('mailto:user@example.org'),
+  ],
 ]);
 ```
 <br>
 
-Create a mbox persona identifier with a persona's `$id` an array of `$data`.
+Create a mbox persona identifier for the persona with this `$id`.
 ```php
-LearningLocker::persona($id)->identifier()->create([
-  "key" => "mbox",
-  "value" => 'mailto:user@example.org',
+LearningLocker::personaIdentifier()->create([
+  "persona" => $id,
+  "ifi" => [
+    "key" => "mbox",
+    "value" => 'mailto:user@example.org',
+  ],
 ]);
 ```
 <br>
 
-Create a openId persona identifier with a persona's `$id` an array of `$data`.
+Create a openId persona identifier for the persona with this `$id`.
 ```php
-LearningLocker::persona($id)->identifier()->create([
-  "key" => "openid",
-  "value" => 'http://www.example.org/example-user',
+LearningLocker::personaIdentifier()->create([
+  "persona" => $id,
+  "ifi" => [
+    "key" => "openid",
+    "value" => 'http://www.example.org/example-user',
+  ],
 ]);
 ```
 
@@ -87,7 +105,7 @@ LearningLocker::persona($id)->identifier()->create([
 <details><summary>Persona Identifier Example</summary>
 <br>
 
-You can select the persona via the data array `'persona' => '59c1219936229d4ce9634603'` or via the `persona($id)` function.
+You can select the persona via the data array `'persona' => '59c1219936229d4ce9634603'`.
 
 <h3>Account Persona Attribute</h3>
 
